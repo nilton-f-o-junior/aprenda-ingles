@@ -104,7 +104,7 @@ class LanguageLearning {
                 lessonItem.dataset.lessonId = lesson.id;
 
                 lessonItem.addEventListener('click', () => {
-                    this.loadLesson(lesson.id);
+                    this.loadLesson(lesson.id, true);
                     toggleMenu();
                 });
                 this.elements.menuContainer.appendChild(lessonItem);
@@ -112,7 +112,7 @@ class LanguageLearning {
         });
     }
 
-    loadLesson(lessonId) {
+    loadLesson(lessonId, autoPlay = false) {
         let foundLesson = null;
         for (let module of this.lessonsData.modules) {
             foundLesson = module.lessons.find(l => l.id === lessonId);
@@ -124,6 +124,7 @@ class LanguageLearning {
             this.displayLesson(foundLesson);
             this.updateActiveMenuItem(lessonId);
             localStorage.setItem('lastLessonId', lessonId);
+            if (autoPlay) this.playCurrentAudio();
         }
     }
 
@@ -324,7 +325,7 @@ class LanguageLearning {
         this.lessonsData.modules.forEach(m => allLessons.push(...m.lessons));
         const index = allLessons.findIndex(l => l.id === this.currentLesson?.id);
         const nextTarget = allLessons[index + direction];
-        if (nextTarget) this.loadLesson(nextTarget.id);
+        if (nextTarget) this.loadLesson(nextTarget.id, true);
     }
 
     updateActiveMenuItem(lessonId) {
