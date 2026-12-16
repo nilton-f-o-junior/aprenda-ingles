@@ -180,17 +180,17 @@
         },
         {
           "id": "2-5",
-          "portugues": "escova de dentes",
+          "portugues": "escova de dente",
           "english": "toothbrush",
           "audio": "/src/assets/audio/vocabulary/module-02/toothbrush.mp3",
-          "hint": "Toothbrush = Escova de dentes"
+          "hint": "Toothbrush = Escova de dente"
         },
         {
           "id": "2-6",
-          "portugues": "pasta de dentes",
+          "portugues": "pasta de dente",
           "english": "toothpaste",
           "audio": "/src/assets/audio/vocabulary/module-02/toothpaste.mp3",
-          "hint": "Toothpaste = Pasta de dentes"
+          "hint": "Toothpaste = Pasta de dente"
         },
         {
           "id": "2-7",
