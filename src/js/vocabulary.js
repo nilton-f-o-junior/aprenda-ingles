@@ -24,6 +24,7 @@ class LanguageLearning {
         this.lessonsData = null;
         this.currentLesson = null;
         this.currentAudio = null;
+        this.audioPlayTimeout = null;
         this.progress = this.loadProgress();
 
         this.elements = {
@@ -124,7 +125,11 @@ class LanguageLearning {
             this.displayLesson(foundLesson);
             this.updateActiveMenuItem(lessonId);
             localStorage.setItem('lastLessonId', lessonId);
-            if (autoPlay) this.playCurrentAudio();
+            this.clearScheduledAudio();
+            if (autoPlay) {
+                this.stopCurrentAudio();
+                this.scheduleCurrentAudio(500);
+            }
         }
     }
 
@@ -283,12 +288,32 @@ class LanguageLearning {
         }
     }
 
-    playCurrentAudio() {
-        if (!this.currentLesson?.audio) return;
+    clearScheduledAudio() {
+        if (this.audioPlayTimeout) {
+            clearTimeout(this.audioPlayTimeout);
+            this.audioPlayTimeout = null;
+        }
+    }
+
+    stopCurrentAudio() {
         if (this.currentAudio) {
             this.currentAudio.pause();
             this.currentAudio.currentTime = 0;
         }
+    }
+
+    scheduleCurrentAudio(delay) {
+        this.clearScheduledAudio();
+        this.audioPlayTimeout = setTimeout(() => {
+            this.audioPlayTimeout = null;
+            this.playCurrentAudio();
+        }, delay);
+    }
+
+    playCurrentAudio() {
+        this.clearScheduledAudio();
+        if (!this.currentLesson?.audio) return;
+        this.stopCurrentAudio();
         this.currentAudio = new Audio(this.currentLesson.audio);
         this.currentAudio.play().catch(e => console.error('Erro ao tocar áudio:', e));
     }
