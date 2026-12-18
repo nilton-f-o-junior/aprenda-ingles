@@ -21,10 +21,10 @@ if (startButton && dividerButton && playButton) {
 }
 
 
-/* categories.html  */
+/* categories.html */
 
-const vocabularyButton = document.querySelector('.vocabulary-button');
-const vocabularyUrl = 'vocabulary.html';
+const vocabularyButton = document.getElementById('vocabularyButton');
+const vocabularyUrl = 'categories-vocabulary.html';
 
 if (vocabularyButton) {
   vocabularyButton.addEventListener('click', () => {
@@ -32,11 +32,32 @@ if (vocabularyButton) {
   });
 }
 
-const expressionsButton = document.querySelector('.expressions-button');
+const expressionsButton = document.getElementById('expressionsButton');
 const expressionsUrl = 'expressions.html';
 
 if (expressionsButton) {
   expressionsButton.addEventListener('click', () => {
     window.location.href = expressionsUrl;
+  });
+}
+
+
+/* categories-vocabulary.html */
+
+const englishPortugueseButton = document.getElementById('englishPortugueseButton');
+const englishPortugueseUrl = 'vocabulary-ingles.html';
+
+if (englishPortugueseButton) {
+  englishPortugueseButton.addEventListener('click', () => {
+    window.location.href = englishPortugueseUrl;
+  });
+}
+
+const portugueseEnglishButton = document.getElementById('portugueseEnglishButton');
+const portugueseEnglishUrl = 'vocabulary-portugues.html';
+
+if (portugueseEnglishButton) {
+  portugueseEnglishButton.addEventListener('click', () => {
+    window.location.href = portugueseEnglishUrl;
   });
 }

@@ -24,7 +24,9 @@ class LanguageLearning {
         this.lessonsData = null;
         this.currentLesson = null;
         this.currentAudio = null;
+        this.audioPlayTimeout = null;
         this.progress = this.loadProgress();
+        this.direction = this.getLessonDirection();
 
         this.elements = {
             menuContainer: document.getElementById('menuContainer'),
@@ -57,9 +59,26 @@ class LanguageLearning {
         }
     }
 
+    getLessonsDataPath() {
+        const script = document.querySelector('script[data-lessons]');
+        return script?.dataset.lessons || '/src/assets/data/vocabulary-ingles.json';
+    }
+
+    getLessonDirection() {
+        const script = document.querySelector('script[data-lessons]');
+        const source = script?.dataset.source === 'portugues' ? 'portugues' : 'english';
+        return {
+            source,
+            target: source === 'english' ? 'portugues' : 'english',
+            speechLang: source === 'english' ? 'en-US' : 'pt-BR',
+            recognitionLang: source === 'english' ? 'pt-BR' : 'en-US'
+        };
+    }
+
     async loadLessons() {
         try {
-            const possiblePaths = ['/src/assets/data/vocabulary.json'];
+            const lessonsDataPath = this.getLessonsDataPath();
+            const possiblePaths = [lessonsDataPath];
             let response;
 
             for (const path of possiblePaths) {
@@ -100,7 +119,7 @@ class LanguageLearning {
             module.lessons.forEach(lesson => {
                 const lessonItem = document.createElement('div');
                 lessonItem.className = 'lesson-item';
-                lessonItem.textContent = lesson.english;
+                lessonItem.textContent = lesson[this.direction.source];
                 lessonItem.dataset.lessonId = lesson.id;
 
                 lessonItem.addEventListener('click', () => {
@@ -124,12 +143,16 @@ class LanguageLearning {
             this.displayLesson(foundLesson);
             this.updateActiveMenuItem(lessonId);
             localStorage.setItem('lastLessonId', lessonId);
-            if (autoPlay) this.playCurrentAudio();
+            this.clearScheduledAudio();
+            if (autoPlay) {
+                this.stopCurrentAudio();
+                this.scheduleCurrentAudio(500);
+            }
         }
     }
 
     displayLesson(lesson) {
-        if (this.elements.englishPhrase) this.elements.englishPhrase.textContent = lesson.english;
+        if (this.elements.englishPhrase) this.elements.englishPhrase.textContent = lesson[this.direction.source];
         if (this.elements.hintText) this.elements.hintText.textContent = 'Dica!?'; // Sempre começa com "Dica!?"
         
         this.resetUI();
@@ -184,7 +207,7 @@ class LanguageLearning {
         }
 
         const recognition = new SpeechRecognitionAPI();
-        recognition.lang = 'pt-BR';
+        recognition.lang = this.direction.recognitionLang;
         recognition.continuous = false;
         recognition.interimResults = false;
         recognition.maxAlternatives = 1;
@@ -226,9 +249,9 @@ class LanguageLearning {
     checkTranslation() {
         if (!this.currentLesson || !this.elements.userInput) return;
 
-        // Comparação usando o campo 'portugues'
+        // Comparação usando o idioma de destino da página
         const userText = normalize(this.elements.userInput.value);
-        const correctText = normalize(this.currentLesson.portugues);
+        const correctText = normalize(this.currentLesson[this.direction.target]);
 
         if (userText === correctText) {
             // ACERTOU
@@ -283,14 +306,48 @@ class LanguageLearning {
         }
     }
 
-    playCurrentAudio() {
-        if (!this.currentLesson?.audio) return;
+    clearScheduledAudio() {
+        if (this.audioPlayTimeout) {
+            clearTimeout(this.audioPlayTimeout);
+            this.audioPlayTimeout = null;
+        }
+    }
+
+    stopCurrentAudio() {
         if (this.currentAudio) {
             this.currentAudio.pause();
             this.currentAudio.currentTime = 0;
+            this.currentAudio = null;
         }
-        this.currentAudio = new Audio(this.currentLesson.audio);
-        this.currentAudio.play().catch(e => console.error('Erro ao tocar áudio:', e));
+        if ('speechSynthesis' in window) {
+            window.speechSynthesis.cancel();
+        }
+    }
+
+    scheduleCurrentAudio(delay) {
+        this.clearScheduledAudio();
+        this.audioPlayTimeout = setTimeout(() => {
+            this.audioPlayTimeout = null;
+            this.playCurrentAudio();
+        }, delay);
+    }
+
+    playCurrentAudio() {
+        this.clearScheduledAudio();
+        if (!this.currentLesson) return;
+        this.stopCurrentAudio();
+
+        if (this.currentLesson.audio) {
+            this.currentAudio = new Audio(this.currentLesson.audio);
+            this.currentAudio.play().catch(e => console.error('Erro ao tocar áudio:', e));
+            return;
+        }
+
+        if ('speechSynthesis' in window) {
+            const utterance = new SpeechSynthesisUtterance(this.currentLesson[this.direction.source]);
+            utterance.lang = this.direction.speechLang;
+            window.speechSynthesis.speak(utterance);
+        }
     }
 
     toggleHint() {
