@@ -49,24 +49,30 @@ main {
 }
 
 .vocabulary-button {
-  width: 266px;
+  width: auto;
+  min-width: 266px;
   height: 64px;
+  padding: 0 32px 0 24px;
   border: none;
   font-family: var(--font-main);
   font-size: var(--font-size-desktop);
   color: var(--text-primary);
+  white-space: nowrap;
   background: radial-gradient(circle at right, transparent 14px, var(--color-blue) 10px);
 }
 
 .expressions-button {
   position: relative;
-  width: 266px;
+  width: auto;
+  min-width: 266px;
   height: 64px;
+  padding: 0 24px;
   margin-left: 20px;
   border: none;
   font-family: var(--font-main);
   font-size: 24px;
   color: var(--text-primary);
+  white-space: nowrap;
   background-color: var(--color-blue);
 }
 
@@ -118,18 +124,23 @@ main {
     flex-direction: column;
     align-items: center;
     gap: 24px;
+    width: 100%;
   }
 
   .vocabulary-button {
-    width: 247px;
+    width: min(100%, 320px);
+    min-width: 0;
     height: 56px;
+    padding: 0 24px;
     font-size: var(--font-size-mobile);
     background: radial-gradient(circle at right, transparent 9px, var(--color-blue) 9px);
   }
 
   .expressions-button {
-    width: 247px;
+    width: min(100%, 320px);
+    min-width: 0;
     height: 56px;
+    padding: 0 20px;
     margin-left: 0;
     font-size: var(--font-size-mobile);
   }
