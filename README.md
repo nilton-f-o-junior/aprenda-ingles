@@ -79,17 +79,19 @@ aprenda-ingles/
 └── src/                          # Código fonte
     ├── assets/                   # Recursos do projeto
     │   ├── audio/                # Áudios das frases
-    │   │   ├── expressions/      # Áudios de expressões
-    │   │   │   ├── module-01/    # Módulo 1
-    │   │   │   ├── module-02/    # Módulo 2
-    │   │   │   └── ...           # Outros módulos
-    │   │   └── vocabulary/       # Áudios de vocabulário
-    │   │       ├── module-01/    # Módulo 1
-    │   │       ├── module-02/    # Módulo 2
-    │   │       └── ...           # Outros módulos
-    │   ├── data/                 # Dados em JSON
-    │   │   ├── expressions.json  # Frases de expressões
-    │   │   └── vocabulary.json   # Frases de vocabulário
+    │   │   ├── expressions/         # Áudios de expressões
+    │   │   │   ├── module-01/       # Módulo 1
+    │   │   │   ├── module-02/       # Módulo 2
+    │   │   │   └── ...              # Outros módulos
+    │   │   ├── vocabulary-ingles/   # Áudios de vocabulário (Inglês)
+    │   │   │   ├── module-01/       # Módulo 1
+    │   │   │   ├── module-02/       # Módulo 2
+    │   │   │   └── ...              # Outros módulos
+    │   │   └── vocabulary-portugues/ # Áudios de vocabulário (Português)
+    │   ├── data/                    # Dados em JSON
+    │   │   ├── expressions.json     # Frases de expressões
+    │   │   ├── vocabulary-ingles.json   # Frases de vocabulário (Inglês)
+    │   │   └── vocabulary-portugues.json # Frases de vocabulário (Português)
     │   └── images/               # Imagens do projeto
     ├── css/                      # Estilos
     ├── js/                       # Scripts JavaScript
@@ -98,52 +100,54 @@ aprenda-ingles/
 
 ## 🔧 Como Adicionar Novas Frases
 
-Edite o arquivo `data.json` seguindo este formato:
+Edite o arquivo `vocabulary-ingles.json` ou `vocabulary-portugues.json` seguindo este formato:
 
 ```json
-[
-  {
-    "id": 1,
-    "title": "Módulo 1",
-    "lessons": [
-      {
-        "id": "1-1",
-        "portugues": "Bom dia",
-        "english": "Good morning",
-        "audio": "/src/assets/audio/vocabulary/module-01/good-morning.mp3",
-        "hint": ""
-      },
-      {
-        "id": "1-2",
-        "portugues": "Como você está?",
-        "english": "How are you?",
-        "audio": "/src/assets/audio/vocabulary/module-01/how-are-you.mp3",
-        "hint": "Usado para cumprimentar"
-      }
-    ]
-  },
-  {
-    "id": 2,
-    "title": "Módulo 2",
-    "lessons": [
-      {
-        "id": "2-1",
-        "portugues": "Muito obrigado",
-        "english": "Thank you very much",
-        "audio": "/src/assets/audio/vocabulary/module-02/thank-you-very-much.mp3",
-        "hint": ""
-      }
-    ]
-  }
-]
+{
+  "modules": [
+    {
+      "id": 1,
+      "title": "Módulo 1",
+      "lessons": [
+        {
+          "id": "1-1",
+          "portugues": "Bom dia",
+          "english": "Good morning",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-01/good-morning.mp3",
+          "hint": ""
+        },
+        {
+          "id": "1-2",
+          "portugues": "Como você está?",
+          "english": "How are you?",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-01/how-are-you.mp3",
+          "hint": "Usado para cumprimentar"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Módulo 2",
+      "lessons": [
+        {
+          "id": "2-1",
+          "portugues": "Muito obrigado",
+          "english": "Thank you very much",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-02/thank-you-very-much.mp3",
+          "hint": ""
+        }
+      ]
+    }
+  ]
+}
 ```
 
 É só adicionar novos objetos no array correspondente!
 
 ## 🎵 Adicionando Áudios
 
-1. Adicione os arquivos de áudio na pasta `audio/vocabulario/` ou `audio/expressoes/`
-2. Atualize o campo `audioUrl` no `data.json` com o caminho correto
+1. Adicione os arquivos de áudio na pasta `audio/vocabulary-ingles/`, `audio/vocabulary-portugues/` ou `audio/expressions/`
+2. Atualize o campo `audio` no JSON correspondente com o caminho correto
 3. Formatos suportados: MP3, WAV, OGG
 
 ## 📅 Atualizações
