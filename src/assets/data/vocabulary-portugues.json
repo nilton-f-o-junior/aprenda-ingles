@@ -7,141 +7,141 @@
         {
           "id": "1-1",
           "english": "the",
-          "portugues": "o / a / os / as",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-01/the.mp3",
-          "hint": "o / a / os / as = The"
+          "portugues": "o",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-01/the.mp3",
+          "hint": "O / a / os / as = The"
         },
         {
           "id": "1-2",
           "english": "be",
-          "portugues": "ser / estar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-01/be.mp3",
+          "portugues": "ser",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-01/be.mp3",
           "hint": "Ser / estar = Be"
         },
         {
           "id": "1-3",
           "english": "to",
           "portugues": "para",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-01/to.mp3",
-          "hint": "Para = To"
+          "audio": "/src/assets/audio/vocabulary-portugues/module-01/to.mp3",
+          "hint": "Para / a = To"
         },
         {
           "id": "1-4",
           "english": "of",
           "portugues": "de",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-01/of.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-01/of.mp3",
           "hint": "De = Of"
         },
         {
           "id": "1-5",
           "english": "and",
           "portugues": "e",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-01/and.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-01/and.mp3",
           "hint": "E = And"
         },
         {
           "id": "1-6",
           "english": "a",
           "portugues": "um",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-01/a.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-01/a.mp3",
           "hint": "Um = A"
         },
         {
           "id": "1-7",
           "english": "in",
           "portugues": "em",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-01/in.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-01/in.mp3",
           "hint": "Em = In"
         },
         {
           "id": "1-8",
           "english": "that",
           "portugues": "que",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-01/that.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-01/that.mp3",
           "hint": "Que = That"
         },
         {
           "id": "1-9",
           "english": "have",
           "portugues": "ter",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-01/have.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-01/have.mp3",
           "hint": "Ter = Have"
         },
         {
           "id": "1-10",
           "english": "I",
           "portugues": "eu",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-01/i.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-01/i.mp3",
           "hint": "Eu = I"
         },
         {
           "id": "1-11",
           "english": "it",
-          "portugues": "isso",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-01/it.mp3",
-          "hint": "Isso = It"
+          "portugues": "ele",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-01/it.mp3",
+          "hint": "Ele / ela / isso = It"
         },
         {
           "id": "1-12",
           "english": "for",
           "portugues": "por",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-01/for.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-01/for.mp3",
           "hint": "Por = For"
         },
         {
           "id": "1-13",
           "english": "not",
           "portugues": "não",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-01/not.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-01/not.mp3",
           "hint": "Não = Not"
         },
         {
           "id": "1-14",
           "english": "on",
-          "portugues": "sobre",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-01/on.mp3",
-          "hint": "Sobre = On"
+          "portugues": "em",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-01/on.mp3",
+          "hint": "Em / sobre = On"
         },
         {
           "id": "1-15",
           "english": "with",
           "portugues": "com",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-01/with.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-01/with.mp3",
           "hint": "Com = With"
         },
         {
           "id": "1-16",
           "english": "he",
           "portugues": "ele",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-01/he.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-01/he.mp3",
           "hint": "Ele = He"
         },
         {
           "id": "1-17",
           "english": "as",
           "portugues": "como",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-01/as.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-01/as.mp3",
           "hint": "Como = As"
         },
         {
           "id": "1-18",
           "english": "you",
           "portugues": "você",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-01/you.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-01/you.mp3",
           "hint": "Você = You"
         },
         {
           "id": "1-19",
           "english": "do",
           "portugues": "fazer",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-01/do.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-01/do.mp3",
           "hint": "Fazer = Do"
         },
         {
           "id": "1-20",
           "english": "at",
           "portugues": "em",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-01/at.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-01/at.mp3",
           "hint": "Em = At"
         }
       ]
@@ -154,141 +154,141 @@
           "id": "2-1",
           "english": "this",
           "portugues": "este",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-02/this.mp3",
-          "hint": "Este = This"
+          "audio": "/src/assets/audio/vocabulary-portugues/module-02/this.mp3",
+          "hint": "Este / esta / isto = This"
         },
         {
           "id": "2-2",
           "english": "but",
           "portugues": "mas",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-02/but.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-02/but.mp3",
           "hint": "Mas = But"
         },
         {
           "id": "2-3",
           "english": "his",
           "portugues": "dele",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-02/his.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-02/his.mp3",
           "hint": "Dele = His"
         },
         {
           "id": "2-4",
           "english": "by",
           "portugues": "por",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-02/by.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-02/by.mp3",
           "hint": "Por = By"
         },
         {
           "id": "2-5",
           "english": "from",
           "portugues": "de",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-02/from.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-02/from.mp3",
           "hint": "De = From"
         },
         {
           "id": "2-6",
           "english": "they",
           "portugues": "eles",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-02/they.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-02/they.mp3",
           "hint": "Eles = They"
         },
         {
           "id": "2-7",
           "english": "we",
           "portugues": "nós",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-02/we.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-02/we.mp3",
           "hint": "Nós = We"
         },
         {
           "id": "2-8",
           "english": "say",
           "portugues": "dizer",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-02/say.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-02/say.mp3",
           "hint": "Dizer = Say"
         },
         {
           "id": "2-9",
           "english": "her",
           "portugues": "dela",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-02/her.mp3",
-          "hint": "Dela = Her"
+          "audio": "/src/assets/audio/vocabulary-portugues/module-02/her.mp3",
+          "hint": "Dela / a / lhe = Her"
         },
         {
           "id": "2-10",
           "english": "she",
           "portugues": "ela",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-02/she.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-02/she.mp3",
           "hint": "Ela = She"
         },
         {
           "id": "2-11",
           "english": "or",
           "portugues": "ou",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-02/or.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-02/or.mp3",
           "hint": "Ou = Or"
         },
         {
           "id": "2-12",
           "english": "an",
           "portugues": "um",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-02/an.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-02/an.mp3",
           "hint": "Um = An"
         },
         {
           "id": "2-13",
           "english": "will",
-          "portugues": "vai",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-02/will.mp3",
-          "hint": "Vai = Will"
+          "portugues": "irá",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-02/will.mp3",
+          "hint": "Irá / vai = Will"
         },
         {
           "id": "2-14",
           "english": "my",
           "portugues": "meu",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-02/my.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-02/my.mp3",
           "hint": "Meu = My"
         },
         {
           "id": "2-15",
           "english": "one",
           "portugues": "um",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-02/one.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-02/one.mp3",
           "hint": "Um = One"
         },
         {
           "id": "2-16",
           "english": "all",
           "portugues": "tudo",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-02/all.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-02/all.mp3",
           "hint": "Tudo = All"
         },
         {
           "id": "2-17",
           "english": "would",
           "portugues": "iria",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-02/would.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-02/would.mp3",
           "hint": "Iria = Would"
         },
         {
           "id": "2-18",
           "english": "there",
           "portugues": "lá",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-02/there.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-02/there.mp3",
           "hint": "Lá = There"
         },
         {
           "id": "2-19",
           "english": "their",
           "portugues": "deles",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-02/their.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-02/their.mp3",
           "hint": "Deles = Their"
         },
         {
           "id": "2-20",
           "english": "what",
-          "portugues": "o quê",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-02/what.mp3",
-          "hint": "O quê = What"
+          "portugues": "o que",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-02/what.mp3",
+          "hint": "O que = What"
         }
       ]
     },
@@ -300,141 +300,141 @@
           "id": "3-1",
           "english": "so",
           "portugues": "então",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-03/so.mp3",
-          "hint": "Então = So"
+          "audio": "/src/assets/audio/vocabulary-portugues/module-03/so.mp3",
+          "hint": "Então / tão / assim = So"
         },
         {
           "id": "3-2",
           "english": "up",
-          "portugues": "cima",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-03/up.mp3",
-          "hint": "Cima = Up"
+          "portugues": "para cima",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-03/up.mp3",
+          "hint": "Para cima / em cima = Up"
         },
         {
           "id": "3-3",
           "english": "out",
           "portugues": "fora",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-03/out.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-03/out.mp3",
           "hint": "Fora = Out"
         },
         {
           "id": "3-4",
           "english": "if",
           "portugues": "se",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-03/if.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-03/if.mp3",
           "hint": "Se = If"
         },
         {
           "id": "3-5",
           "english": "about",
           "portugues": "sobre",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-03/about.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-03/about.mp3",
           "hint": "Sobre = About"
         },
         {
           "id": "3-6",
           "english": "who",
           "portugues": "quem",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-03/who.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-03/who.mp3",
           "hint": "Quem = Who"
         },
         {
           "id": "3-7",
           "english": "get",
-          "portugues": "conseguir",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-03/get.mp3",
-          "hint": "Conseguir = Get"
+          "portugues": "obter",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-03/get.mp3",
+          "hint": "Obter / receber / pegar / ficar = Get"
         },
         {
           "id": "3-8",
           "english": "which",
           "portugues": "qual",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-03/which.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-03/which.mp3",
           "hint": "Qual = Which"
         },
         {
           "id": "3-9",
           "english": "go",
           "portugues": "ir",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-03/go.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-03/go.mp3",
           "hint": "Ir = Go"
         },
         {
           "id": "3-10",
           "english": "me",
-          "portugues": "mim",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-03/me.mp3",
-          "hint": "Mim = Me"
+          "portugues": "me",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-03/me.mp3",
+          "hint": "Me / mim = Me"
         },
         {
           "id": "3-11",
           "english": "when",
           "portugues": "quando",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-03/when.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-03/when.mp3",
           "hint": "Quando = When"
         },
         {
           "id": "3-12",
           "english": "make",
           "portugues": "fazer",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-03/make.mp3",
-          "hint": "Fazer = Make"
+          "audio": "/src/assets/audio/vocabulary-portugues/module-03/make.mp3",
+          "hint": "Fazer / criar / produzir = Make"
         },
         {
           "id": "3-13",
           "english": "can",
           "portugues": "poder",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-03/can.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-03/can.mp3",
           "hint": "Poder = Can"
         },
         {
           "id": "3-14",
           "english": "like",
           "portugues": "gostar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-03/like.mp3",
-          "hint": "Gostar = Like"
+          "audio": "/src/assets/audio/vocabulary-portugues/module-03/like.mp3",
+          "hint": "Gostar / como = Like"
         },
         {
           "id": "3-15",
           "english": "time",
           "portugues": "tempo",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-03/time.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-03/time.mp3",
           "hint": "Tempo = Time"
         },
         {
           "id": "3-16",
           "english": "no",
           "portugues": "não",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-03/no.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-03/no.mp3",
           "hint": "Não = No"
         },
         {
           "id": "3-17",
           "english": "just",
           "portugues": "apenas",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-03/just.mp3",
-          "hint": "Apenas = Just"
+          "audio": "/src/assets/audio/vocabulary-portugues/module-03/just.mp3",
+          "hint": "Apenas / só / justo = Just"
         },
         {
           "id": "3-18",
           "english": "him",
-          "portugues": "ele",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-03/him.mp3",
-          "hint": "Ele = Him"
+          "portugues": "o",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-03/him.mp3",
+          "hint": "O / lhe / ele = Him"
         },
         {
           "id": "3-19",
           "english": "know",
           "portugues": "saber",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-03/know.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-03/know.mp3",
           "hint": "Saber = Know"
         },
         {
           "id": "3-20",
           "english": "take",
           "portugues": "pegar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-03/take.mp3",
-          "hint": "Pegar = Take"
+          "audio": "/src/assets/audio/vocabulary-portugues/module-03/take.mp3",
+          "hint": "Pegar / levar / tomar = Take"
         }
       ]
     },
@@ -446,140 +446,140 @@
           "id": "4-1",
           "english": "person",
           "portugues": "pessoa",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-04/person.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-04/person.mp3",
           "hint": "Pessoa = Person"
         },
         {
           "id": "4-2",
           "english": "into",
-          "portugues": "para dentro",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-04/into.mp3",
-          "hint": "Para dentro = Into"
+          "portugues": "em",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-04/into.mp3",
+          "hint": "Em / para dentro de = Into"
         },
         {
           "id": "4-3",
           "english": "year",
           "portugues": "ano",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-04/year.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-04/year.mp3",
           "hint": "Ano = Year"
         },
         {
           "id": "4-4",
           "english": "your",
           "portugues": "seu",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-04/your.mp3",
-          "hint": "Seu = Your"
+          "audio": "/src/assets/audio/vocabulary-portugues/module-04/your.mp3",
+          "hint": "Seu / teu / de você = Your"
         },
         {
           "id": "4-5",
           "english": "good",
           "portugues": "bom",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-04/good.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-04/good.mp3",
           "hint": "Bom = Good"
         },
         {
           "id": "4-6",
           "english": "some",
           "portugues": "algum",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-04/some.mp3",
-          "hint": "Algum = Some"
+          "audio": "/src/assets/audio/vocabulary-portugues/module-04/some.mp3",
+          "hint": "Algum / alguns = Some"
         },
         {
           "id": "4-7",
           "english": "could",
           "portugues": "poderia",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-04/could.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-04/could.mp3",
           "hint": "Poderia = Could"
         },
         {
           "id": "4-8",
           "english": "them",
-          "portugues": "eles",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-04/them.mp3",
-          "hint": "Eles = Them"
+          "portugues": "os",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-04/them.mp3",
+          "hint": "Os / as / lhes / eles = Them"
         },
         {
           "id": "4-9",
           "english": "see",
           "portugues": "ver",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-04/see.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-04/see.mp3",
           "hint": "Ver = See"
         },
         {
           "id": "4-10",
           "english": "other",
           "portugues": "outro",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-04/other.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-04/other.mp3",
           "hint": "Outro = Other"
         },
         {
           "id": "4-11",
           "english": "than",
           "portugues": "do que",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-04/than.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-04/than.mp3",
           "hint": "Do que = Than"
         },
         {
           "id": "4-12",
           "english": "then",
           "portugues": "então",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-04/then.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-04/then.mp3",
           "hint": "Então = Then"
         },
         {
           "id": "4-13",
           "english": "now",
           "portugues": "agora",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-04/now.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-04/now.mp3",
           "hint": "Agora = Now"
         },
         {
           "id": "4-14",
           "english": "look",
           "portugues": "olhar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-04/look.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-04/look.mp3",
           "hint": "Olhar = Look"
         },
         {
           "id": "4-15",
           "english": "only",
           "portugues": "só",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-04/only.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-04/only.mp3",
           "hint": "Só = Only"
         },
         {
           "id": "4-16",
           "english": "come",
           "portugues": "vir",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-04/come.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-04/come.mp3",
           "hint": "Vir = Come"
         },
         {
           "id": "4-17",
           "english": "its",
           "portugues": "seu",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-04/its.mp3",
-          "hint": "Seu = Its"
+          "audio": "/src/assets/audio/vocabulary-portugues/module-04/its.mp3",
+          "hint": "Seu / sua / dele / dela = Its"
         },
         {
           "id": "4-18",
           "english": "over",
           "portugues": "sobre",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-04/over.mp3",
-          "hint": "Sobre = Over"
+          "audio": "/src/assets/audio/vocabulary-portugues/module-04/over.mp3",
+          "hint": "Sobre / por cima / acima = Over"
         },
         {
           "id": "4-19",
           "english": "think",
           "portugues": "pensar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-04/think.mp3",
-          "hint": "Pensar = Think"
+          "audio": "/src/assets/audio/vocabulary-portugues/module-04/think.mp3",
+          "hint": "Pensar / achar = Think"
         },
         {
           "id": "4-20",
           "english": "also",
           "portugues": "também",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-04/also.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-04/also.mp3",
           "hint": "Também = Also"
         }
       ]
@@ -592,141 +592,141 @@
           "id": "5-1",
           "english": "back",
           "portugues": "voltar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-05/back.mp3",
-          "hint": "Voltar = Back"
+          "audio": "/src/assets/audio/vocabulary-portugues/module-05/back.mp3",
+          "hint": "Voltar / de volta / costas = Back"
         },
         {
           "id": "5-2",
           "english": "after",
           "portugues": "depois",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-05/after.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-05/after.mp3",
           "hint": "Depois = After"
         },
         {
           "id": "5-3",
           "english": "use",
           "portugues": "usar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-05/use.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-05/use.mp3",
           "hint": "Usar = Use"
         },
         {
           "id": "5-4",
           "english": "two",
           "portugues": "dois",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-05/two.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-05/two.mp3",
           "hint": "Dois = Two"
         },
         {
           "id": "5-5",
           "english": "how",
           "portugues": "como",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-05/how.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-05/how.mp3",
           "hint": "Como = How"
         },
         {
           "id": "5-6",
           "english": "our",
           "portugues": "nosso",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-05/our.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-05/our.mp3",
           "hint": "Nosso = Our"
         },
         {
           "id": "5-7",
           "english": "work",
           "portugues": "trabalho",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-05/work.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-05/work.mp3",
           "hint": "Trabalho = Work"
         },
         {
           "id": "5-8",
           "english": "first",
           "portugues": "primeiro",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-05/first.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-05/first.mp3",
           "hint": "Primeiro = First"
         },
         {
           "id": "5-9",
           "english": "well",
           "portugues": "bem",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-05/well.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-05/well.mp3",
           "hint": "Bem = Well"
         },
         {
           "id": "5-10",
           "english": "way",
-          "portugues": "jeito",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-05/way.mp3",
-          "hint": "Jeito = Way"
+          "portugues": "caminho",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-05/way.mp3",
+          "hint": "Caminho / maneira / jeito = Way"
         },
         {
           "id": "5-11",
           "english": "even",
           "portugues": "até",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-05/even.mp3",
-          "hint": "Até = Even"
+          "audio": "/src/assets/audio/vocabulary-portugues/module-05/even.mp3",
+          "hint": "Até / mesmo = Even"
         },
         {
           "id": "5-12",
           "english": "new",
           "portugues": "novo",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-05/new.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-05/new.mp3",
           "hint": "Novo = New"
         },
         {
           "id": "5-13",
           "english": "want",
           "portugues": "querer",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-05/want.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-05/want.mp3",
           "hint": "Querer = Want"
         },
         {
           "id": "5-14",
           "english": "because",
           "portugues": "porque",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-05/because.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-05/because.mp3",
           "hint": "Porque = Because"
         },
         {
           "id": "5-15",
           "english": "any",
           "portugues": "qualquer",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-05/any.mp3",
-          "hint": "Qualquer = Any"
+          "audio": "/src/assets/audio/vocabulary-portugues/module-05/any.mp3",
+          "hint": "Qualquer / algum / nenhum = Any"
         },
         {
           "id": "5-16",
           "english": "these",
           "portugues": "estes",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-05/these.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-05/these.mp3",
           "hint": "Estes = These"
         },
         {
           "id": "5-17",
           "english": "give",
           "portugues": "dar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-05/give.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-05/give.mp3",
           "hint": "Dar = Give"
         },
         {
           "id": "5-18",
           "english": "day",
           "portugues": "dia",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-05/day.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-05/day.mp3",
           "hint": "Dia = Day"
         },
         {
           "id": "5-19",
           "english": "most",
-          "portugues": "mais",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-05/most.mp3",
-          "hint": "Mais = Most"
+          "portugues": "a maioria",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-05/most.mp3",
+          "hint": "A maioria / mais = Most"
         },
         {
           "id": "5-20",
           "english": "us",
-          "portugues": "nós",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-05/us.mp3",
-          "hint": "Nós = Us"
+          "portugues": "nos",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-05/us.mp3",
+          "hint": "Nos / nós = Us"
         }
       ]
     },
@@ -738,140 +738,140 @@
           "id": "6-1",
           "english": "people",
           "portugues": "pessoas",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-06/people.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-06/people.mp3",
           "hint": "Pessoas = People"
         },
         {
           "id": "6-2",
           "english": "find",
           "portugues": "encontrar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-06/find.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-06/find.mp3",
           "hint": "Encontrar = Find"
         },
         {
           "id": "6-3",
           "english": "tell",
           "portugues": "contar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-06/tell.mp3",
-          "hint": "Contar = Tell"
+          "audio": "/src/assets/audio/vocabulary-portugues/module-06/tell.mp3",
+          "hint": "Contar / dizer = Tell"
         },
         {
           "id": "6-4",
           "english": "ask",
           "portugues": "perguntar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-06/ask.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-06/ask.mp3",
           "hint": "Perguntar = Ask"
         },
         {
           "id": "6-5",
           "english": "seem",
           "portugues": "parecer",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-06/seem.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-06/seem.mp3",
           "hint": "Parecer = Seem"
         },
         {
           "id": "6-6",
           "english": "feel",
           "portugues": "sentir",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-06/feel.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-06/feel.mp3",
           "hint": "Sentir = Feel"
         },
         {
           "id": "6-7",
           "english": "try",
           "portugues": "tentar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-06/try.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-06/try.mp3",
           "hint": "Tentar = Try"
         },
         {
           "id": "6-8",
           "english": "leave",
           "portugues": "sair",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-06/leave.mp3",
-          "hint": "Sair = Leave"
+          "audio": "/src/assets/audio/vocabulary-portugues/module-06/leave.mp3",
+          "hint": "Sair / deixar = Leave"
         },
         {
           "id": "6-9",
           "english": "call",
           "portugues": "chamar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-06/call.mp3",
-          "hint": "Chamar = Call"
+          "audio": "/src/assets/audio/vocabulary-portugues/module-06/call.mp3",
+          "hint": "Chamar / ligar = Call"
         },
         {
           "id": "6-10",
           "english": "help",
           "portugues": "ajudar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-06/help.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-06/help.mp3",
           "hint": "Ajudar = Help"
         },
         {
           "id": "6-11",
           "english": "talk",
           "portugues": "falar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-06/talk.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-06/talk.mp3",
           "hint": "Falar = Talk"
         },
         {
           "id": "6-12",
           "english": "turn",
           "portugues": "virar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-06/turn.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-06/turn.mp3",
           "hint": "Virar = Turn"
         },
         {
           "id": "6-13",
           "english": "start",
           "portugues": "começar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-06/start.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-06/start.mp3",
           "hint": "Começar = Start"
         },
         {
           "id": "6-14",
           "english": "show",
           "portugues": "mostrar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-06/show.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-06/show.mp3",
           "hint": "Mostrar = Show"
         },
         {
           "id": "6-15",
           "english": "hear",
           "portugues": "ouvir",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-06/hear.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-06/hear.mp3",
           "hint": "Ouvir = Hear"
         },
         {
           "id": "6-16",
           "english": "play",
           "portugues": "brincar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-06/play.mp3",
-          "hint": "Brincar = Play"
+          "audio": "/src/assets/audio/vocabulary-portugues/module-06/play.mp3",
+          "hint": "Brincar / jogar / tocar = Play"
         },
         {
           "id": "6-17",
           "english": "run",
           "portugues": "correr",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-06/run.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-06/run.mp3",
           "hint": "Correr = Run"
         },
         {
           "id": "6-18",
           "english": "move",
           "portugues": "mover",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-06/move.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-06/move.mp3",
           "hint": "Mover = Move"
         },
         {
           "id": "6-19",
           "english": "live",
           "portugues": "viver",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-06/live.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-06/live.mp3",
           "hint": "Viver = Live"
         },
         {
           "id": "6-20",
           "english": "believe",
           "portugues": "acreditar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-06/believe.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-06/believe.mp3",
           "hint": "Acreditar = Believe"
         }
       ]
@@ -884,140 +884,140 @@
           "id": "7-1",
           "english": "hold",
           "portugues": "segurar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-07/hold.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-07/hold.mp3",
           "hint": "Segurar = Hold"
         },
         {
           "id": "7-2",
           "english": "bring",
           "portugues": "trazer",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-07/bring.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-07/bring.mp3",
           "hint": "Trazer = Bring"
         },
         {
           "id": "7-3",
           "english": "happen",
           "portugues": "acontecer",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-07/happen.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-07/happen.mp3",
           "hint": "Acontecer = Happen"
         },
         {
           "id": "7-4",
           "english": "write",
           "portugues": "escrever",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-07/write.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-07/write.mp3",
           "hint": "Escrever = Write"
         },
         {
           "id": "7-5",
           "english": "provide",
           "portugues": "fornecer",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-07/provide.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-07/provide.mp3",
           "hint": "Fornecer = Provide"
         },
         {
           "id": "7-6",
           "english": "sit",
-          "portugues": "sentar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-07/sit.mp3",
-          "hint": "Sentar = Sit"
+          "portugues": "sentar-se",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-07/sit.mp3",
+          "hint": "Sentar-se = Sit"
         },
         {
           "id": "7-7",
           "english": "stand",
-          "portugues": "levantar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-07/stand.mp3",
-          "hint": "Levantar = Stand"
+          "portugues": "ficar de pé",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-07/stand.mp3",
+          "hint": "Ficar de pé = Stand"
         },
         {
           "id": "7-8",
           "english": "lose",
           "portugues": "perder",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-07/lose.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-07/lose.mp3",
           "hint": "Perder = Lose"
         },
         {
           "id": "7-9",
           "english": "pay",
           "portugues": "pagar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-07/pay.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-07/pay.mp3",
           "hint": "Pagar = Pay"
         },
         {
           "id": "7-10",
           "english": "meet",
-          "portugues": "encontrar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-07/meet.mp3",
-          "hint": "Encontrar = Meet"
+          "portugues": "conhecer",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-07/meet.mp3",
+          "hint": "Conhecer / encontrar-se = Meet"
         },
         {
           "id": "7-11",
           "english": "include",
           "portugues": "incluir",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-07/include.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-07/include.mp3",
           "hint": "Incluir = Include"
         },
         {
           "id": "7-12",
           "english": "continue",
           "portugues": "continuar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-07/continue.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-07/continue.mp3",
           "hint": "Continuar = Continue"
         },
         {
           "id": "7-13",
           "english": "set",
           "portugues": "definir",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-07/set.mp3",
-          "hint": "Definir = Set"
+          "audio": "/src/assets/audio/vocabulary-portugues/module-07/set.mp3",
+          "hint": "Definir / colocar / ajustar = Set"
         },
         {
           "id": "7-14",
           "english": "learn",
           "portugues": "aprender",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-07/learn.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-07/learn.mp3",
           "hint": "Aprender = Learn"
         },
         {
           "id": "7-15",
           "english": "change",
           "portugues": "mudar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-07/change.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-07/change.mp3",
           "hint": "Mudar = Change"
         },
         {
           "id": "7-16",
           "english": "lead",
           "portugues": "liderar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-07/lead.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-07/lead.mp3",
           "hint": "Liderar = Lead"
         },
         {
           "id": "7-17",
           "english": "understand",
           "portugues": "entender",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-07/understand.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-07/understand.mp3",
           "hint": "Entender = Understand"
         },
         {
           "id": "7-18",
           "english": "watch",
           "portugues": "assistir",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-07/watch.mp3",
-          "hint": "Assistir = Watch"
+          "audio": "/src/assets/audio/vocabulary-portugues/module-07/watch.mp3",
+          "hint": "Assistir / observar = Watch"
         },
         {
           "id": "7-19",
           "english": "follow",
           "portugues": "seguir",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-07/follow.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-07/follow.mp3",
           "hint": "Seguir = Follow"
         },
         {
           "id": "7-20",
           "english": "stop",
           "portugues": "parar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-07/stop.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-07/stop.mp3",
           "hint": "Parar = Stop"
         }
       ]
@@ -1030,140 +1030,140 @@
           "id": "8-1",
           "english": "create",
           "portugues": "criar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-08/create.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-08/create.mp3",
           "hint": "Criar = Create"
         },
         {
           "id": "8-2",
           "english": "speak",
           "portugues": "falar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-08/speak.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-08/speak.mp3",
           "hint": "Falar = Speak"
         },
         {
           "id": "8-3",
           "english": "read",
           "portugues": "ler",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-08/read.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-08/read.mp3",
           "hint": "Ler = Read"
         },
         {
           "id": "8-4",
           "english": "allow",
           "portugues": "permitir",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-08/allow.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-08/allow.mp3",
           "hint": "Permitir = Allow"
         },
         {
           "id": "8-5",
           "english": "add",
           "portugues": "adicionar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-08/add.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-08/add.mp3",
           "hint": "Adicionar = Add"
         },
         {
           "id": "8-6",
           "english": "spend",
           "portugues": "gastar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-08/spend.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-08/spend.mp3",
           "hint": "Gastar = Spend"
         },
         {
           "id": "8-7",
           "english": "grow",
           "portugues": "crescer",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-08/grow.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-08/grow.mp3",
           "hint": "Crescer = Grow"
         },
         {
           "id": "8-8",
           "english": "open",
           "portugues": "abrir",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-08/open.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-08/open.mp3",
           "hint": "Abrir = Open"
         },
         {
           "id": "8-9",
           "english": "walk",
           "portugues": "andar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-08/walk.mp3",
-          "hint": "Andar = Walk"
+          "audio": "/src/assets/audio/vocabulary-portugues/module-08/walk.mp3",
+          "hint": "Andar / caminhar = Walk"
         },
         {
           "id": "8-10",
           "english": "win",
           "portugues": "vencer",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-08/win.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-08/win.mp3",
           "hint": "Vencer = Win"
         },
         {
           "id": "8-11",
           "english": "offer",
           "portugues": "oferecer",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-08/offer.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-08/offer.mp3",
           "hint": "Oferecer = Offer"
         },
         {
           "id": "8-12",
           "english": "remember",
           "portugues": "lembrar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-08/remember.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-08/remember.mp3",
           "hint": "Lembrar = Remember"
         },
         {
           "id": "8-13",
           "english": "love",
           "portugues": "amar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-08/love.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-08/love.mp3",
           "hint": "Amar = Love"
         },
         {
           "id": "8-14",
           "english": "consider",
           "portugues": "considerar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-08/consider.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-08/consider.mp3",
           "hint": "Considerar = Consider"
         },
         {
           "id": "8-15",
           "english": "appear",
           "portugues": "aparecer",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-08/appear.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-08/appear.mp3",
           "hint": "Aparecer = Appear"
         },
         {
           "id": "8-16",
           "english": "buy",
           "portugues": "comprar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-08/buy.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-08/buy.mp3",
           "hint": "Comprar = Buy"
         },
         {
           "id": "8-17",
           "english": "wait",
           "portugues": "esperar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-08/wait.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-08/wait.mp3",
           "hint": "Esperar = Wait"
         },
         {
           "id": "8-18",
           "english": "serve",
           "portugues": "servir",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-08/serve.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-08/serve.mp3",
           "hint": "Servir = Serve"
         },
         {
           "id": "8-19",
           "english": "die",
           "portugues": "morrer",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-08/die.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-08/die.mp3",
           "hint": "Morrer = Die"
         },
         {
           "id": "8-20",
           "english": "send",
           "portugues": "enviar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-08/send.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-08/send.mp3",
           "hint": "Enviar = Send"
         }
       ]
@@ -1176,140 +1176,140 @@
           "id": "9-1",
           "english": "home",
           "portugues": "casa",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-09/home.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-09/home.mp3",
           "hint": "Casa = Home"
         },
         {
           "id": "9-2",
           "english": "life",
           "portugues": "vida",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-09/life.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-09/life.mp3",
           "hint": "Vida = Life"
         },
         {
           "id": "9-3",
           "english": "world",
           "portugues": "mundo",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-09/world.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-09/world.mp3",
           "hint": "Mundo = World"
         },
         {
           "id": "9-4",
           "english": "school",
           "portugues": "escola",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-09/school.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-09/school.mp3",
           "hint": "Escola = School"
         },
         {
           "id": "9-5",
           "english": "hand",
           "portugues": "mão",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-09/hand.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-09/hand.mp3",
           "hint": "Mão = Hand"
         },
         {
           "id": "9-6",
           "english": "part",
           "portugues": "parte",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-09/part.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-09/part.mp3",
           "hint": "Parte = Part"
         },
         {
           "id": "9-7",
           "english": "child",
           "portugues": "criança",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-09/child.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-09/child.mp3",
           "hint": "Criança = Child"
         },
         {
           "id": "9-8",
           "english": "eye",
           "portugues": "olho",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-09/eye.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-09/eye.mp3",
           "hint": "Olho = Eye"
         },
         {
           "id": "9-9",
           "english": "woman",
           "portugues": "mulher",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-09/woman.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-09/woman.mp3",
           "hint": "Mulher = Woman"
         },
         {
           "id": "9-10",
           "english": "man",
           "portugues": "homem",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-09/man.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-09/man.mp3",
           "hint": "Homem = Man"
         },
         {
           "id": "9-11",
           "english": "place",
           "portugues": "lugar",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-09/place.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-09/place.mp3",
           "hint": "Lugar = Place"
         },
         {
           "id": "9-12",
           "english": "week",
           "portugues": "semana",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-09/week.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-09/week.mp3",
           "hint": "Semana = Week"
         },
         {
           "id": "9-13",
           "english": "case",
           "portugues": "caso",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-09/case.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-09/case.mp3",
           "hint": "Caso = Case"
         },
         {
           "id": "9-14",
           "english": "point",
           "portugues": "ponto",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-09/point.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-09/point.mp3",
           "hint": "Ponto = Point"
         },
         {
           "id": "9-15",
           "english": "company",
           "portugues": "empresa",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-09/company.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-09/company.mp3",
           "hint": "Empresa = Company"
         },
         {
           "id": "9-16",
           "english": "number",
           "portugues": "número",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-09/number.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-09/number.mp3",
           "hint": "Número = Number"
         },
         {
           "id": "9-17",
           "english": "group",
           "portugues": "grupo",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-09/group.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-09/group.mp3",
           "hint": "Grupo = Group"
         },
         {
           "id": "9-18",
           "english": "problem",
           "portugues": "problema",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-09/problem.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-09/problem.mp3",
           "hint": "Problema = Problem"
         },
         {
           "id": "9-19",
           "english": "fact",
           "portugues": "fato",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-09/fact.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-09/fact.mp3",
           "hint": "Fato = Fact"
         },
         {
           "id": "9-20",
           "english": "thing",
           "portugues": "coisa",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-09/thing.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-09/thing.mp3",
           "hint": "Coisa = Thing"
         }
       ]
@@ -1322,141 +1322,141 @@
           "id": "10-1",
           "english": "great",
           "portugues": "ótimo",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-10/great.mp3",
-          "hint": "Ótimo = Great"
+          "audio": "/src/assets/audio/vocabulary-portugues/module-10/great.mp3",
+          "hint": "Ótimo / grande = Great"
         },
         {
           "id": "10-2",
           "english": "big",
           "portugues": "grande",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-10/big.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-10/big.mp3",
           "hint": "Grande = Big"
         },
         {
           "id": "10-3",
           "english": "small",
           "portugues": "pequeno",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-10/small.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-10/small.mp3",
           "hint": "Pequeno = Small"
         },
         {
           "id": "10-4",
           "english": "large",
-          "portugues": "largo",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-10/large.mp3",
-          "hint": "Largo = Large"
+          "portugues": "grande",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-10/large.mp3",
+          "hint": "Grande / amplo = Large"
         },
         {
           "id": "10-5",
           "english": "next",
           "portugues": "próximo",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-10/next.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-10/next.mp3",
           "hint": "Próximo = Next"
         },
         {
           "id": "10-6",
           "english": "early",
           "portugues": "cedo",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-10/early.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-10/early.mp3",
           "hint": "Cedo = Early"
         },
         {
           "id": "10-7",
           "english": "young",
           "portugues": "jovem",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-10/young.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-10/young.mp3",
           "hint": "Jovem = Young"
         },
         {
           "id": "10-8",
           "english": "important",
           "portugues": "importante",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-10/important.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-10/important.mp3",
           "hint": "Importante = Important"
         },
         {
           "id": "10-9",
           "english": "few",
           "portugues": "poucos",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-10/few.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-10/few.mp3",
           "hint": "Poucos = Few"
         },
         {
           "id": "10-10",
           "english": "public",
           "portugues": "público",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-10/public.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-10/public.mp3",
           "hint": "Público = Public"
         },
         {
           "id": "10-11",
           "english": "bad",
           "portugues": "ruim",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-10/bad.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-10/bad.mp3",
           "hint": "Ruim = Bad"
         },
         {
           "id": "10-12",
           "english": "same",
           "portugues": "mesmo",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-10/same.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-10/same.mp3",
           "hint": "Mesmo = Same"
         },
         {
           "id": "10-13",
           "english": "able",
           "portugues": "capaz",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-10/able.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-10/able.mp3",
           "hint": "Capaz = Able"
         },
         {
           "id": "10-14",
           "english": "high",
           "portugues": "alto",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-10/high.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-10/high.mp3",
           "hint": "Alto = High"
         },
         {
           "id": "10-15",
           "english": "long",
           "portugues": "longo",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-10/long.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-10/long.mp3",
           "hint": "Longo = Long"
         },
         {
           "id": "10-16",
           "english": "little",
           "portugues": "pouco",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-10/little.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-10/little.mp3",
           "hint": "Pouco = Little"
         },
         {
           "id": "10-17",
           "english": "old",
           "portugues": "velho",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-10/old.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-10/old.mp3",
           "hint": "Velho = Old"
         },
         {
           "id": "10-18",
           "english": "right",
           "portugues": "certo",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-10/right.mp3",
-          "hint": "Certo = Right"
+          "audio": "/src/assets/audio/vocabulary-portugues/module-10/right.mp3",
+          "hint": "Certo / direita / direito = Right"
         },
         {
           "id": "10-19",
           "english": "different",
           "portugues": "diferente",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-10/different.mp3",
+          "audio": "/src/assets/audio/vocabulary-portugues/module-10/different.mp3",
           "hint": "Diferente = Different"
         },
         {
           "id": "10-20",
           "english": "last",
           "portugues": "último",
-          "audio": "/src/assets/audio/vocabulary-ingles/module-10/last.mp3",
-          "hint": "Último = Last"
+          "audio": "/src/assets/audio/vocabulary-portugues/module-10/last.mp3",
+          "hint": "Último / durar = Last"
         }
       ]
     }
