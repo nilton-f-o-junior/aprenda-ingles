@@ -83,15 +83,14 @@ aprenda-ingles/
     │   │   │   ├── module-01/       # Módulo 1
     │   │   │   ├── module-02/       # Módulo 2
     │   │   │   └── ...              # Outros módulos
-    │   │   ├── vocabulary-ingles/   # Áudios de vocabulário (Inglês)
-    │   │   │   ├── module-01/       # Módulo 1
-    │   │   │   ├── module-02/       # Módulo 2
-    │   │   │   └── ...              # Outros módulos
-    │   │   └── vocabulary-portugues/ # Áudios de vocabulário (Português)
+    │   │   └── vocabulary-ingles/   # Áudios de vocabulário (Inglês)
+    │   │       ├── module-01/       # Módulo 1
+    │   │       ├── module-02/       # Módulo 2
+    │   │       └── ...              # Outros módulos
     │   ├── data/                    # Dados em JSON
     │   │   ├── expressions.json     # Frases de expressões
     │   │   ├── vocabulary-ingles.json   # Frases de vocabulário (Inglês)
-    │   │   └── vocabulary-portugues.json # Frases de vocabulário (Português)
+    │   │   └── vocabulary-portugues.json # Lista Português → Inglês (áudios em vocabulary-ingles)
     │   └── images/               # Imagens do projeto
     ├── css/                      # Estilos
     ├── js/                       # Scripts JavaScript
@@ -146,7 +145,7 @@ Edite o arquivo `vocabulary-ingles.json` ou `vocabulary-portugues.json` seguindo
 
 ## 🎵 Adicionando Áudios
 
-1. Adicione os arquivos de áudio na pasta `audio/vocabulary-ingles/`, `audio/vocabulary-portugues/` ou `audio/expressions/`
+1. Adicione os arquivos de áudio na pasta `audio/vocabulary-ingles/` (usada pelas duas páginas de vocabulário) ou `audio/expressions/`
 2. Atualize o campo `audio` no JSON correspondente com o caminho correto
 3. Formatos suportados: MP3, WAV, OGG
 
