@@ -8,140 +8,140 @@
           "id": "1-1",
           "portugues": "comida",
           "english": "food",
-          "audio": "/src/assets/audio/vocabulary/module-01/food.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-01/food.mp3",
           "hint": "Food = Comida"
         },
         {
           "id": "1-2",
           "portugues": "arroz",
           "english": "rice",
-          "audio": "/src/assets/audio/vocabulary/module-01/rice.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-01/rice.mp3",
           "hint": "Rice = Arroz"
         },
         {
           "id": "1-3",
           "portugues": "feijão",
           "english": "bean",
-          "audio": "/src/assets/audio/vocabulary/module-01/bean.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-01/bean.mp3",
           "hint": "Bean = Feijão"
         },
         {
           "id": "1-4",
           "portugues": "pão",
           "english": "bread",
-          "audio": "/src/assets/audio/vocabulary/module-01/bread.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-01/bread.mp3",
           "hint": "Bread = Pão"
         },
         {
           "id": "1-5",
           "portugues": "água",
           "english": "water",
-          "audio": "/src/assets/audio/vocabulary/module-01/water.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-01/water.mp3",
           "hint": "Water = Água"
         },
         {
           "id": "1-6",
           "portugues": "leite",
           "english": "milk",
-          "audio": "/src/assets/audio/vocabulary/module-01/milk.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-01/milk.mp3",
           "hint": "Milk = Leite"
         },
         {
           "id": "1-7",
           "portugues": "café",
           "english": "coffee",
-          "audio": "/src/assets/audio/vocabulary/module-01/coffee.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-01/coffee.mp3",
           "hint": "Coffee = Café"
         },
         {
           "id": "1-8",
           "portugues": "chá",
           "english": "tea",
-          "audio": "/src/assets/audio/vocabulary/module-01/tea.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-01/tea.mp3",
           "hint": "Tea = Chá"
         },
         {
           "id": "1-9",
           "portugues": "carne",
           "english": "meat",
-          "audio": "/src/assets/audio/vocabulary/module-01/meat.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-01/meat.mp3",
           "hint": "Meat = Carne"
         },
         {
           "id": "1-10",
           "portugues": "frango",
           "english": "chicken",
-          "audio": "/src/assets/audio/vocabulary/module-01/chicken.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-01/chicken.mp3",
           "hint": "Chicken = Frango"
         },
         {
           "id": "1-11",
           "portugues": "peixe",
           "english": "fish",
-          "audio": "/src/assets/audio/vocabulary/module-01/fish.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-01/fish.mp3",
           "hint": "Fish = Peixe"
         },
         {
           "id": "1-12",
           "portugues": "ovo",
           "english": "egg",
-          "audio": "/src/assets/audio/vocabulary/module-01/egg.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-01/egg.mp3",
           "hint": "Egg = Ovo"
         },
         {
           "id": "1-13",
           "portugues": "queijo",
           "english": "cheese",
-          "audio": "/src/assets/audio/vocabulary/module-01/cheese.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-01/cheese.mp3",
           "hint": "Cheese = Queijo"
         },
         {
           "id": "1-14",
           "portugues": "fruta",
           "english": "fruit",
-          "audio": "/src/assets/audio/vocabulary/module-01/fruit.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-01/fruit.mp3",
           "hint": "Fruit = Fruta"
         },
         {
           "id": "1-15",
           "portugues": "maçã",
           "english": "apple",
-          "audio": "/src/assets/audio/vocabulary/module-01/apple.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-01/apple.mp3",
           "hint": "Apple = Maçã"
         },
         {
           "id": "1-16",
           "portugues": "banana",
           "english": "banana",
-          "audio": "/src/assets/audio/vocabulary/module-01/banana.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-01/banana.mp3",
           "hint": "Banana = Banana"
         },
         {
           "id": "1-17",
           "portugues": "salada",
           "english": "salad",
-          "audio": "/src/assets/audio/vocabulary/module-01/salad.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-01/salad.mp3",
           "hint": "Salad = Salada"
         },
         {
           "id": "1-18",
           "portugues": "açúcar",
           "english": "sugar",
-          "audio": "/src/assets/audio/vocabulary/module-01/sugar.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-01/sugar.mp3",
           "hint": "Sugar = Açúcar"
         },
         {
           "id": "1-19",
           "portugues": "sal",
           "english": "salt",
-          "audio": "/src/assets/audio/vocabulary/module-01/salt.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-01/salt.mp3",
           "hint": "Salt = Sal"
         },
         {
           "id": "1-20",
           "portugues": "manteiga",
           "english": "butter",
-          "audio": "/src/assets/audio/vocabulary/module-01/butter.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-01/butter.mp3",
           "hint": "Butter = Manteiga"
         }
       ]
@@ -154,140 +154,140 @@
           "id": "2-1",
           "portugues": "banheiro",
           "english": "bathroom",
-          "audio": "/src/assets/audio/vocabulary/module-02/bathroom.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-02/bathroom.mp3",
           "hint": "Bathroom = Banheiro"
         },
         {
           "id": "2-2",
           "portugues": "toalha",
           "english": "towel",
-          "audio": "/src/assets/audio/vocabulary/module-02/towel.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-02/towel.mp3",
           "hint": "Towel = Toalha"
         },
         {
           "id": "2-3",
           "portugues": "sabonete",
           "english": "soap",
-          "audio": "/src/assets/audio/vocabulary/module-02/soap.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-02/soap.mp3",
           "hint": "Soap = Sabonete"
         },
         {
           "id": "2-4",
           "portugues": "xampu",
           "english": "shampoo",
-          "audio": "/src/assets/audio/vocabulary/module-02/shampoo.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-02/shampoo.mp3",
           "hint": "Shampoo = Xampu"
         },
         {
           "id": "2-5",
           "portugues": "escova de dente",
           "english": "toothbrush",
-          "audio": "/src/assets/audio/vocabulary/module-02/toothbrush.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-02/toothbrush.mp3",
           "hint": "Toothbrush = Escova de dente"
         },
         {
           "id": "2-6",
           "portugues": "pasta de dente",
           "english": "toothpaste",
-          "audio": "/src/assets/audio/vocabulary/module-02/toothpaste.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-02/toothpaste.mp3",
           "hint": "Toothpaste = Pasta de dente"
         },
         {
           "id": "2-7",
           "portugues": "espelho",
           "english": "mirror",
-          "audio": "/src/assets/audio/vocabulary/module-02/mirror.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-02/mirror.mp3",
           "hint": "Mirror = Espelho"
         },
         {
           "id": "2-8",
           "portugues": "chuveiro",
           "english": "shower",
-          "audio": "/src/assets/audio/vocabulary/module-02/shower.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-02/shower.mp3",
           "hint": "Shower = Chuveiro"
         },
         {
           "id": "2-9",
           "portugues": "vaso sanitário",
           "english": "toilet",
-          "audio": "/src/assets/audio/vocabulary/module-02/toilet.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-02/toilet.mp3",
           "hint": "Toilet = Vaso sanitário"
         },
         {
           "id": "2-10",
           "portugues": "papel higiênico",
           "english": "toilet paper",
-          "audio": "/src/assets/audio/vocabulary/module-02/toilet-paper.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-02/toilet-paper.mp3",
           "hint": "Toilet paper = Papel higiênico"
         },
         {
           "id": "2-11",
           "portugues": "torneira",
           "english": "faucet",
-          "audio": "/src/assets/audio/vocabulary/module-02/faucet.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-02/faucet.mp3",
           "hint": "Faucet = Torneira"
         },
         {
           "id": "2-12",
           "portugues": "pia",
           "english": "sink",
-          "audio": "/src/assets/audio/vocabulary/module-02/sink.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-02/sink.mp3",
           "hint": "Sink = Pia"
         },
         {
           "id": "2-13",
           "portugues": "fio dental",
           "english": "dental floss",
-          "audio": "/src/assets/audio/vocabulary/module-02/dental-floss.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-02/dental-floss.mp3",
           "hint": "Dental floss = Fio dental"
         },
         {
           "id": "2-14",
           "portugues": "pente",
           "english": "comb",
-          "audio": "/src/assets/audio/vocabulary/module-02/comb.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-02/comb.mp3",
           "hint": "Comb = Pente"
         },
         {
           "id": "2-15",
           "portugues": "escova de cabelo",
           "english": "hairbrush",
-          "audio": "/src/assets/audio/vocabulary/module-02/hairbrush.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-02/hairbrush.mp3",
           "hint": "Hairbrush = Escova de cabelo"
         },
         {
           "id": "2-16",
           "portugues": "desodorante",
           "english": "deodorant",
-          "audio": "/src/assets/audio/vocabulary/module-02/deodorant.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-02/deodorant.mp3",
           "hint": "Deodorant = Desodorante"
         },
         {
           "id": "2-17",
           "portugues": "banheira",
           "english": "bathtub",
-          "audio": "/src/assets/audio/vocabulary/module-02/bathtub.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-02/bathtub.mp3",
           "hint": "Bathtub = Banheira"
         },
         {
           "id": "2-18",
           "portugues": "tapete de banheiro",
           "english": "bath mat",
-          "audio": "/src/assets/audio/vocabulary/module-02/bath-mat.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-02/bath-mat.mp3",
           "hint": "Bath mat = Tapete de banheiro"
         },
         {
           "id": "2-19",
           "portugues": "esponja",
           "english": "sponge",
-          "audio": "/src/assets/audio/vocabulary/module-02/sponge.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-02/sponge.mp3",
           "hint": "Sponge = Esponja"
         },
         {
           "id": "2-20",
           "portugues": "lixeira",
           "english": "trash can",
-          "audio": "/src/assets/audio/vocabulary/module-02/trash-can.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-02/trash-can.mp3",
           "hint": "Trash can = Lixeira"
         }
       ]
@@ -300,140 +300,140 @@
           "id": "3-1",
           "portugues": "cozinha",
           "english": "kitchen",
-          "audio": "/src/assets/audio/vocabulary/module-03/kitchen.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-03/kitchen.mp3",
           "hint": "Kitchen = Cozinha"
         },
         {
           "id": "3-2",
           "portugues": "geladeira",
           "english": "fridge",
-          "audio": "/src/assets/audio/vocabulary/module-03/fridge.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-03/fridge.mp3",
           "hint": "Fridge = Geladeira"
         },
         {
           "id": "3-3",
           "portugues": "fogão",
           "english": "stove",
-          "audio": "/src/assets/audio/vocabulary/module-03/stove.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-03/stove.mp3",
           "hint": "Stove = Fogão"
         },
         {
           "id": "3-4",
           "portugues": "forno",
           "english": "oven",
-          "audio": "/src/assets/audio/vocabulary/module-03/oven.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-03/oven.mp3",
           "hint": "Oven = Forno"
         },
         {
           "id": "3-5",
           "portugues": "micro-ondas",
           "english": "microwave",
-          "audio": "/src/assets/audio/vocabulary/module-03/microwave.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-03/microwave.mp3",
           "hint": "Microwave = Micro-ondas"
         },
         {
           "id": "3-6",
           "portugues": "prato",
           "english": "plate",
-          "audio": "/src/assets/audio/vocabulary/module-03/plate.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-03/plate.mp3",
           "hint": "Plate = Prato"
         },
         {
           "id": "3-7",
           "portugues": "copo",
           "english": "glass",
-          "audio": "/src/assets/audio/vocabulary/module-03/glass.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-03/glass.mp3",
           "hint": "Glass = Copo"
         },
         {
           "id": "3-8",
           "portugues": "xícara",
           "english": "cup",
-          "audio": "/src/assets/audio/vocabulary/module-03/cup.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-03/cup.mp3",
           "hint": "Cup = Xícara"
         },
         {
           "id": "3-9",
           "portugues": "garfo",
           "english": "fork",
-          "audio": "/src/assets/audio/vocabulary/module-03/fork.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-03/fork.mp3",
           "hint": "Fork = Garfo"
         },
         {
           "id": "3-10",
           "portugues": "faca",
           "english": "knife",
-          "audio": "/src/assets/audio/vocabulary/module-03/knife.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-03/knife.mp3",
           "hint": "Knife = Faca"
         },
         {
           "id": "3-11",
           "portugues": "colher",
           "english": "spoon",
-          "audio": "/src/assets/audio/vocabulary/module-03/spoon.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-03/spoon.mp3",
           "hint": "Spoon = Colher"
         },
         {
           "id": "3-12",
           "portugues": "panela",
           "english": "pan",
-          "audio": "/src/assets/audio/vocabulary/module-03/pan.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-03/pan.mp3",
           "hint": "Pan = Panela"
         },
         {
           "id": "3-13",
           "portugues": "frigideira",
           "english": "frying pan",
-          "audio": "/src/assets/audio/vocabulary/module-03/frying-pan.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-03/frying-pan.mp3",
           "hint": "Frying pan = Frigideira"
         },
         {
           "id": "3-14",
           "portugues": "tábua de corte",
           "english": "cutting board",
-          "audio": "/src/assets/audio/vocabulary/module-03/cutting-board.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-03/cutting-board.mp3",
           "hint": "Cutting board = Tábua de corte"
         },
         {
           "id": "3-15",
           "portugues": "armário",
           "english": "cabinet",
-          "audio": "/src/assets/audio/vocabulary/module-03/cabinet.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-03/cabinet.mp3",
           "hint": "Cabinet = Armário"
         },
         {
           "id": "3-16",
           "portugues": "pia",
           "english": "sink",
-          "audio": "/src/assets/audio/vocabulary/module-03/sink.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-03/sink.mp3",
           "hint": "Sink = Pia"
         },
         {
           "id": "3-17",
           "portugues": "lixeira",
           "english": "trash can",
-          "audio": "/src/assets/audio/vocabulary/module-03/trash-can.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-03/trash-can.mp3",
           "hint": "Trash can = Lixeira"
         },
         {
           "id": "3-18",
           "portugues": "pano de prato",
           "english": "dish towel",
-          "audio": "/src/assets/audio/vocabulary/module-03/dish-towel.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-03/dish-towel.mp3",
           "hint": "Dish towel = Pano de prato"
         },
         {
           "id": "3-19",
           "portugues": "liquidificador",
           "english": "blender",
-          "audio": "/src/assets/audio/vocabulary/module-03/blender.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-03/blender.mp3",
           "hint": "Blender = Liquidificador"
         },
         {
           "id": "3-20",
           "portugues": "detergente",
           "english": "dish soap",
-          "audio": "/src/assets/audio/vocabulary/module-03/dish-soap.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-03/dish-soap.mp3",
           "hint": "Dish soap = Detergente"
         }
       ]
@@ -446,140 +446,140 @@
           "id": "4-1",
           "portugues": "quarto",
           "english": "bedroom",
-          "audio": "/src/assets/audio/vocabulary/module-04/bedroom.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-04/bedroom.mp3",
           "hint": "Bedroom = Quarto"
         },
         {
           "id": "4-2",
           "portugues": "cama",
           "english": "bed",
-          "audio": "/src/assets/audio/vocabulary/module-04/bed.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-04/bed.mp3",
           "hint": "Bed = Cama"
         },
         {
           "id": "4-3",
           "portugues": "colchão",
           "english": "mattress",
-          "audio": "/src/assets/audio/vocabulary/module-04/mattress.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-04/mattress.mp3",
           "hint": "Mattress = Colchão"
         },
         {
           "id": "4-4",
           "portugues": "travesseiro",
           "english": "pillow",
-          "audio": "/src/assets/audio/vocabulary/module-04/pillow.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-04/pillow.mp3",
           "hint": "Pillow = Travesseiro"
         },
         {
           "id": "4-5",
           "portugues": "fronha",
           "english": "pillowcase",
-          "audio": "/src/assets/audio/vocabulary/module-04/pillowcase.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-04/pillowcase.mp3",
           "hint": "Pillowcase = Fronha"
         },
         {
           "id": "4-6",
           "portugues": "lençol",
           "english": "sheet",
-          "audio": "/src/assets/audio/vocabulary/module-04/sheet.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-04/sheet.mp3",
           "hint": "Sheet = Lençol"
         },
         {
           "id": "4-7",
           "portugues": "cobertor",
           "english": "blanket",
-          "audio": "/src/assets/audio/vocabulary/module-04/blanket.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-04/blanket.mp3",
           "hint": "Blanket = Cobertor"
         },
         {
           "id": "4-8",
           "portugues": "edredom",
           "english": "comforter",
-          "audio": "/src/assets/audio/vocabulary/module-04/comforter.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-04/comforter.mp3",
           "hint": "Comforter = Edredom"
         },
         {
           "id": "4-9",
           "portugues": "guarda-roupa",
           "english": "closet",
-          "audio": "/src/assets/audio/vocabulary/module-04/closet.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-04/closet.mp3",
           "hint": "Closet = Guarda-roupa"
         },
         {
           "id": "4-10",
           "portugues": "gaveta",
           "english": "drawer",
-          "audio": "/src/assets/audio/vocabulary/module-04/drawer.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-04/drawer.mp3",
           "hint": "Drawer = Gaveta"
         },
         {
           "id": "4-11",
           "portugues": "mesa de cabeceira",
           "english": "nightstand",
-          "audio": "/src/assets/audio/vocabulary/module-04/nightstand.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-04/nightstand.mp3",
           "hint": "Nightstand = Mesa de cabeceira"
         },
         {
           "id": "4-12",
           "portugues": "abajur",
           "english": "lamp",
-          "audio": "/src/assets/audio/vocabulary/module-04/lamp.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-04/lamp.mp3",
           "hint": "Lamp = Abajur"
         },
         {
           "id": "4-13",
           "portugues": "cabide",
           "english": "hanger",
-          "audio": "/src/assets/audio/vocabulary/module-04/hanger.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-04/hanger.mp3",
           "hint": "Hanger = Cabide"
         },
         {
           "id": "4-14",
           "portugues": "espelho",
           "english": "mirror",
-          "audio": "/src/assets/audio/vocabulary/module-04/mirror.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-04/mirror.mp3",
           "hint": "Mirror = Espelho"
         },
         {
           "id": "4-15",
           "portugues": "tapete",
           "english": "rug",
-          "audio": "/src/assets/audio/vocabulary/module-04/rug.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-04/rug.mp3",
           "hint": "Rug = Tapete"
         },
         {
           "id": "4-16",
           "portugues": "cortina",
           "english": "curtain",
-          "audio": "/src/assets/audio/vocabulary/module-04/curtain.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-04/curtain.mp3",
           "hint": "Curtain = Cortina"
         },
         {
           "id": "4-17",
           "portugues": "janela",
           "english": "window",
-          "audio": "/src/assets/audio/vocabulary/module-04/window.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-04/window.mp3",
           "hint": "Window = Janela"
         },
         {
           "id": "4-18",
           "portugues": "porta",
           "english": "door",
-          "audio": "/src/assets/audio/vocabulary/module-04/door.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-04/door.mp3",
           "hint": "Door = Porta"
         },
         {
           "id": "4-19",
           "portugues": "despertador",
           "english": "alarm clock",
-          "audio": "/src/assets/audio/vocabulary/module-04/alarm-clock.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-04/alarm-clock.mp3",
           "hint": "Alarm clock = Despertador"
         },
         {
           "id": "4-20",
           "portugues": "ar-condicionado",
           "english": "air conditioner",
-          "audio": "/src/assets/audio/vocabulary/module-04/air-conditioner.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-04/air-conditioner.mp3",
           "hint": "Air conditioner = Ar-condicionado"
         }
       ]
@@ -592,140 +592,140 @@
           "id": "5-1",
           "portugues": "roupas",
           "english": "clothes",
-          "audio": "/src/assets/audio/vocabulary/module-05/clothes.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-05/clothes.mp3",
           "hint": "Clothes = Roupas"
         },
         {
           "id": "5-2",
           "portugues": "camiseta",
           "english": "t-shirt",
-          "audio": "/src/assets/audio/vocabulary/module-05/t-shirt.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-05/t-shirt.mp3",
           "hint": "T-shirt = Camiseta"
         },
         {
           "id": "5-3",
           "portugues": "camisa",
           "english": "shirt",
-          "audio": "/src/assets/audio/vocabulary/module-05/shirt.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-05/shirt.mp3",
           "hint": "Shirt = Camisa"
         },
         {
           "id": "5-4",
           "portugues": "calça",
           "english": "pants",
-          "audio": "/src/assets/audio/vocabulary/module-05/pants.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-05/pants.mp3",
           "hint": "Pants = Calça"
         },
         {
           "id": "5-5",
           "portugues": "bermuda",
           "english": "shorts",
-          "audio": "/src/assets/audio/vocabulary/module-05/shorts.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-05/shorts.mp3",
           "hint": "Shorts = Bermuda"
         },
         {
           "id": "5-6",
           "portugues": "saia",
           "english": "skirt",
-          "audio": "/src/assets/audio/vocabulary/module-05/skirt.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-05/skirt.mp3",
           "hint": "Skirt = Saia"
         },
         {
           "id": "5-7",
           "portugues": "vestido",
           "english": "dress",
-          "audio": "/src/assets/audio/vocabulary/module-05/dress.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-05/dress.mp3",
           "hint": "Dress = Vestido"
         },
         {
           "id": "5-8",
           "portugues": "jaqueta",
           "english": "jacket",
-          "audio": "/src/assets/audio/vocabulary/module-05/jacket.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-05/jacket.mp3",
           "hint": "Jacket = Jaqueta"
         },
         {
           "id": "5-9",
           "portugues": "moletom",
           "english": "hoodie",
-          "audio": "/src/assets/audio/vocabulary/module-05/hoodie.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-05/hoodie.mp3",
           "hint": "Hoodie = Moletom"
         },
         {
           "id": "5-10",
           "portugues": "sapatos",
           "english": "shoes",
-          "audio": "/src/assets/audio/vocabulary/module-05/shoes.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-05/shoes.mp3",
           "hint": "Shoes = Sapatos"
         },
         {
           "id": "5-11",
           "portugues": "tênis",
           "english": "sneakers",
-          "audio": "/src/assets/audio/vocabulary/module-05/sneakers.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-05/sneakers.mp3",
           "hint": "Sneakers = Tênis"
         },
         {
           "id": "5-12",
           "portugues": "meias",
           "english": "socks",
-          "audio": "/src/assets/audio/vocabulary/module-05/socks.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-05/socks.mp3",
           "hint": "Socks = Meias"
         },
         {
           "id": "5-13",
           "portugues": "chinelo",
           "english": "flip-flops",
-          "audio": "/src/assets/audio/vocabulary/module-05/flip-flops.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-05/flip-flops.mp3",
           "hint": "Flip-flops = Chinelo"
         },
         {
           "id": "5-14",
           "portugues": "pijama",
           "english": "pajamas",
-          "audio": "/src/assets/audio/vocabulary/module-05/pajamas.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-05/pijamas.mp3",
           "hint": "Pajamas = Pijama"
         },
         {
           "id": "5-15",
           "portugues": "roupa íntima",
           "english": "underwear",
-          "audio": "/src/assets/audio/vocabulary/module-05/underwear.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-05/underwear.mp3",
           "hint": "Underwear = Roupa íntima"
         },
         {
           "id": "5-16",
           "portugues": "sutiã",
           "english": "bra",
-          "audio": "/src/assets/audio/vocabulary/module-05/bra.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-05/bra.mp3",
           "hint": "Bra = Sutiã"
         },
         {
           "id": "5-17",
           "portugues": "cinto",
           "english": "belt",
-          "audio": "/src/assets/audio/vocabulary/module-05/belt.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-05/belt.mp3",
           "hint": "Belt = Cinto"
         },
         {
           "id": "5-18",
           "portugues": "boné",
           "english": "cap",
-          "audio": "/src/assets/audio/vocabulary/module-05/cap.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-05/cap.mp3",
           "hint": "Cap = Boné"
         },
         {
           "id": "5-19",
           "portugues": "chapéu",
           "english": "hat",
-          "audio": "/src/assets/audio/vocabulary/module-05/hat.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-05/hat.mp3",
           "hint": "Hat = Chapéu"
         },
         {
           "id": "5-20",
           "portugues": "luvas",
           "english": "gloves",
-          "audio": "/src/assets/audio/vocabulary/module-05/gloves.mp3",
+          "audio": "/src/assets/audio/vocabulary-ingles/module-05/gloves.mp3",
           "hint": "Gloves = Luvas"
         }
       ]

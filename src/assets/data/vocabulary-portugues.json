@@ -1,0 +1,734 @@
+{
+  "modules": [
+    {
+      "id": 1,
+      "title": "Módulo 1",
+      "lessons": [
+        {
+          "id": "1-1",
+          "portugues": "comida",
+          "english": "food",
+          "audio": "",
+          "hint": "Food = Comida"
+        },
+        {
+          "id": "1-2",
+          "portugues": "arroz",
+          "english": "rice",
+          "audio": "",
+          "hint": "Rice = Arroz"
+        },
+        {
+          "id": "1-3",
+          "portugues": "feijão",
+          "english": "bean",
+          "audio": "",
+          "hint": "Bean = Feijão"
+        },
+        {
+          "id": "1-4",
+          "portugues": "pão",
+          "english": "bread",
+          "audio": "",
+          "hint": "Bread = Pão"
+        },
+        {
+          "id": "1-5",
+          "portugues": "água",
+          "english": "water",
+          "audio": "",
+          "hint": "Water = Água"
+        },
+        {
+          "id": "1-6",
+          "portugues": "leite",
+          "english": "milk",
+          "audio": "",
+          "hint": "Milk = Leite"
+        },
+        {
+          "id": "1-7",
+          "portugues": "café",
+          "english": "coffee",
+          "audio": "",
+          "hint": "Coffee = Café"
+        },
+        {
+          "id": "1-8",
+          "portugues": "chá",
+          "english": "tea",
+          "audio": "",
+          "hint": "Tea = Chá"
+        },
+        {
+          "id": "1-9",
+          "portugues": "carne",
+          "english": "meat",
+          "audio": "",
+          "hint": "Meat = Carne"
+        },
+        {
+          "id": "1-10",
+          "portugues": "frango",
+          "english": "chicken",
+          "audio": "",
+          "hint": "Chicken = Frango"
+        },
+        {
+          "id": "1-11",
+          "portugues": "peixe",
+          "english": "fish",
+          "audio": "",
+          "hint": "Fish = Peixe"
+        },
+        {
+          "id": "1-12",
+          "portugues": "ovo",
+          "english": "egg",
+          "audio": "",
+          "hint": "Egg = Ovo"
+        },
+        {
+          "id": "1-13",
+          "portugues": "queijo",
+          "english": "cheese",
+          "audio": "",
+          "hint": "Cheese = Queijo"
+        },
+        {
+          "id": "1-14",
+          "portugues": "fruta",
+          "english": "fruit",
+          "audio": "",
+          "hint": "Fruit = Fruta"
+        },
+        {
+          "id": "1-15",
+          "portugues": "maçã",
+          "english": "apple",
+          "audio": "",
+          "hint": "Apple = Maçã"
+        },
+        {
+          "id": "1-16",
+          "portugues": "banana",
+          "english": "banana",
+          "audio": "",
+          "hint": "Banana = Banana"
+        },
+        {
+          "id": "1-17",
+          "portugues": "salada",
+          "english": "salad",
+          "audio": "",
+          "hint": "Salad = Salada"
+        },
+        {
+          "id": "1-18",
+          "portugues": "açúcar",
+          "english": "sugar",
+          "audio": "",
+          "hint": "Sugar = Açúcar"
+        },
+        {
+          "id": "1-19",
+          "portugues": "sal",
+          "english": "salt",
+          "audio": "",
+          "hint": "Salt = Sal"
+        },
+        {
+          "id": "1-20",
+          "portugues": "manteiga",
+          "english": "butter",
+          "audio": "",
+          "hint": "Butter = Manteiga"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Módulo 2",
+      "lessons": [
+        {
+          "id": "2-1",
+          "portugues": "banheiro",
+          "english": "bathroom",
+          "audio": "",
+          "hint": "Bathroom = Banheiro"
+        },
+        {
+          "id": "2-2",
+          "portugues": "toalha",
+          "english": "towel",
+          "audio": "",
+          "hint": "Towel = Toalha"
+        },
+        {
+          "id": "2-3",
+          "portugues": "sabonete",
+          "english": "soap",
+          "audio": "",
+          "hint": "Soap = Sabonete"
+        },
+        {
+          "id": "2-4",
+          "portugues": "xampu",
+          "english": "shampoo",
+          "audio": "",
+          "hint": "Shampoo = Xampu"
+        },
+        {
+          "id": "2-5",
+          "portugues": "escova de dente",
+          "english": "toothbrush",
+          "audio": "",
+          "hint": "Toothbrush = Escova de dente"
+        },
+        {
+          "id": "2-6",
+          "portugues": "pasta de dente",
+          "english": "toothpaste",
+          "audio": "",
+          "hint": "Toothpaste = Pasta de dente"
+        },
+        {
+          "id": "2-7",
+          "portugues": "espelho",
+          "english": "mirror",
+          "audio": "",
+          "hint": "Mirror = Espelho"
+        },
+        {
+          "id": "2-8",
+          "portugues": "chuveiro",
+          "english": "shower",
+          "audio": "",
+          "hint": "Shower = Chuveiro"
+        },
+        {
+          "id": "2-9",
+          "portugues": "vaso sanitário",
+          "english": "toilet",
+          "audio": "",
+          "hint": "Toilet = Vaso sanitário"
+        },
+        {
+          "id": "2-10",
+          "portugues": "papel higiênico",
+          "english": "toilet paper",
+          "audio": "",
+          "hint": "Toilet paper = Papel higiênico"
+        },
+        {
+          "id": "2-11",
+          "portugues": "torneira",
+          "english": "faucet",
+          "audio": "",
+          "hint": "Faucet = Torneira"
+        },
+        {
+          "id": "2-12",
+          "portugues": "pia",
+          "english": "sink",
+          "audio": "",
+          "hint": "Sink = Pia"
+        },
+        {
+          "id": "2-13",
+          "portugues": "fio dental",
+          "english": "dental floss",
+          "audio": "",
+          "hint": "Dental floss = Fio dental"
+        },
+        {
+          "id": "2-14",
+          "portugues": "pente",
+          "english": "comb",
+          "audio": "",
+          "hint": "Comb = Pente"
+        },
+        {
+          "id": "2-15",
+          "portugues": "escova de cabelo",
+          "english": "hairbrush",
+          "audio": "",
+          "hint": "Hairbrush = Escova de cabelo"
+        },
+        {
+          "id": "2-16",
+          "portugues": "desodorante",
+          "english": "deodorant",
+          "audio": "",
+          "hint": "Deodorant = Desodorante"
+        },
+        {
+          "id": "2-17",
+          "portugues": "banheira",
+          "english": "bathtub",
+          "audio": "",
+          "hint": "Bathtub = Banheira"
+        },
+        {
+          "id": "2-18",
+          "portugues": "tapete de banheiro",
+          "english": "bath mat",
+          "audio": "",
+          "hint": "Bath mat = Tapete de banheiro"
+        },
+        {
+          "id": "2-19",
+          "portugues": "esponja",
+          "english": "sponge",
+          "audio": "",
+          "hint": "Sponge = Esponja"
+        },
+        {
+          "id": "2-20",
+          "portugues": "lixeira",
+          "english": "trash can",
+          "audio": "",
+          "hint": "Trash can = Lixeira"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Módulo 3",
+      "lessons": [
+        {
+          "id": "3-1",
+          "portugues": "cozinha",
+          "english": "kitchen",
+          "audio": "",
+          "hint": "Kitchen = Cozinha"
+        },
+        {
+          "id": "3-2",
+          "portugues": "geladeira",
+          "english": "fridge",
+          "audio": "",
+          "hint": "Fridge = Geladeira"
+        },
+        {
+          "id": "3-3",
+          "portugues": "fogão",
+          "english": "stove",
+          "audio": "",
+          "hint": "Stove = Fogão"
+        },
+        {
+          "id": "3-4",
+          "portugues": "forno",
+          "english": "oven",
+          "audio": "",
+          "hint": "Oven = Forno"
+        },
+        {
+          "id": "3-5",
+          "portugues": "micro-ondas",
+          "english": "microwave",
+          "audio": "",
+          "hint": "Microwave = Micro-ondas"
+        },
+        {
+          "id": "3-6",
+          "portugues": "prato",
+          "english": "plate",
+          "audio": "",
+          "hint": "Plate = Prato"
+        },
+        {
+          "id": "3-7",
+          "portugues": "copo",
+          "english": "glass",
+          "audio": "",
+          "hint": "Glass = Copo"
+        },
+        {
+          "id": "3-8",
+          "portugues": "xícara",
+          "english": "cup",
+          "audio": "",
+          "hint": "Cup = Xícara"
+        },
+        {
+          "id": "3-9",
+          "portugues": "garfo",
+          "english": "fork",
+          "audio": "",
+          "hint": "Fork = Garfo"
+        },
+        {
+          "id": "3-10",
+          "portugues": "faca",
+          "english": "knife",
+          "audio": "",
+          "hint": "Knife = Faca"
+        },
+        {
+          "id": "3-11",
+          "portugues": "colher",
+          "english": "spoon",
+          "audio": "",
+          "hint": "Spoon = Colher"
+        },
+        {
+          "id": "3-12",
+          "portugues": "panela",
+          "english": "pan",
+          "audio": "",
+          "hint": "Pan = Panela"
+        },
+        {
+          "id": "3-13",
+          "portugues": "frigideira",
+          "english": "frying pan",
+          "audio": "",
+          "hint": "Frying pan = Frigideira"
+        },
+        {
+          "id": "3-14",
+          "portugues": "tábua de corte",
+          "english": "cutting board",
+          "audio": "",
+          "hint": "Cutting board = Tábua de corte"
+        },
+        {
+          "id": "3-15",
+          "portugues": "armário",
+          "english": "cabinet",
+          "audio": "",
+          "hint": "Cabinet = Armário"
+        },
+        {
+          "id": "3-16",
+          "portugues": "pia",
+          "english": "sink",
+          "audio": "",
+          "hint": "Sink = Pia"
+        },
+        {
+          "id": "3-17",
+          "portugues": "lixeira",
+          "english": "trash can",
+          "audio": "",
+          "hint": "Trash can = Lixeira"
+        },
+        {
+          "id": "3-18",
+          "portugues": "pano de prato",
+          "english": "dish towel",
+          "audio": "",
+          "hint": "Dish towel = Pano de prato"
+        },
+        {
+          "id": "3-19",
+          "portugues": "liquidificador",
+          "english": "blender",
+          "audio": "",
+          "hint": "Blender = Liquidificador"
+        },
+        {
+          "id": "3-20",
+          "portugues": "detergente",
+          "english": "dish soap",
+          "audio": "",
+          "hint": "Dish soap = Detergente"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Módulo 4",
+      "lessons": [
+        {
+          "id": "4-1",
+          "portugues": "quarto",
+          "english": "bedroom",
+          "audio": "",
+          "hint": "Bedroom = Quarto"
+        },
+        {
+          "id": "4-2",
+          "portugues": "cama",
+          "english": "bed",
+          "audio": "",
+          "hint": "Bed = Cama"
+        },
+        {
+          "id": "4-3",
+          "portugues": "colchão",
+          "english": "mattress",
+          "audio": "",
+          "hint": "Mattress = Colchão"
+        },
+        {
+          "id": "4-4",
+          "portugues": "travesseiro",
+          "english": "pillow",
+          "audio": "",
+          "hint": "Pillow = Travesseiro"
+        },
+        {
+          "id": "4-5",
+          "portugues": "fronha",
+          "english": "pillowcase",
+          "audio": "",
+          "hint": "Pillowcase = Fronha"
+        },
+        {
+          "id": "4-6",
+          "portugues": "lençol",
+          "english": "sheet",
+          "audio": "",
+          "hint": "Sheet = Lençol"
+        },
+        {
+          "id": "4-7",
+          "portugues": "cobertor",
+          "english": "blanket",
+          "audio": "",
+          "hint": "Blanket = Cobertor"
+        },
+        {
+          "id": "4-8",
+          "portugues": "edredom",
+          "english": "comforter",
+          "audio": "",
+          "hint": "Comforter = Edredom"
+        },
+        {
+          "id": "4-9",
+          "portugues": "guarda-roupa",
+          "english": "closet",
+          "audio": "",
+          "hint": "Closet = Guarda-roupa"
+        },
+        {
+          "id": "4-10",
+          "portugues": "gaveta",
+          "english": "drawer",
+          "audio": "",
+          "hint": "Drawer = Gaveta"
+        },
+        {
+          "id": "4-11",
+          "portugues": "mesa de cabeceira",
+          "english": "nightstand",
+          "audio": "",
+          "hint": "Nightstand = Mesa de cabeceira"
+        },
+        {
+          "id": "4-12",
+          "portugues": "abajur",
+          "english": "lamp",
+          "audio": "",
+          "hint": "Lamp = Abajur"
+        },
+        {
+          "id": "4-13",
+          "portugues": "cabide",
+          "english": "hanger",
+          "audio": "",
+          "hint": "Hanger = Cabide"
+        },
+        {
+          "id": "4-14",
+          "portugues": "espelho",
+          "english": "mirror",
+          "audio": "",
+          "hint": "Mirror = Espelho"
+        },
+        {
+          "id": "4-15",
+          "portugues": "tapete",
+          "english": "rug",
+          "audio": "",
+          "hint": "Rug = Tapete"
+        },
+        {
+          "id": "4-16",
+          "portugues": "cortina",
+          "english": "curtain",
+          "audio": "",
+          "hint": "Curtain = Cortina"
+        },
+        {
+          "id": "4-17",
+          "portugues": "janela",
+          "english": "window",
+          "audio": "",
+          "hint": "Window = Janela"
+        },
+        {
+          "id": "4-18",
+          "portugues": "porta",
+          "english": "door",
+          "audio": "",
+          "hint": "Door = Porta"
+        },
+        {
+          "id": "4-19",
+          "portugues": "despertador",
+          "english": "alarm clock",
+          "audio": "",
+          "hint": "Alarm clock = Despertador"
+        },
+        {
+          "id": "4-20",
+          "portugues": "ar-condicionado",
+          "english": "air conditioner",
+          "audio": "",
+          "hint": "Air conditioner = Ar-condicionado"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Módulo 5",
+      "lessons": [
+        {
+          "id": "5-1",
+          "portugues": "roupas",
+          "english": "clothes",
+          "audio": "",
+          "hint": "Clothes = Roupas"
+        },
+        {
+          "id": "5-2",
+          "portugues": "camiseta",
+          "english": "t-shirt",
+          "audio": "",
+          "hint": "T-shirt = Camiseta"
+        },
+        {
+          "id": "5-3",
+          "portugues": "camisa",
+          "english": "shirt",
+          "audio": "",
+          "hint": "Shirt = Camisa"
+        },
+        {
+          "id": "5-4",
+          "portugues": "calça",
+          "english": "pants",
+          "audio": "",
+          "hint": "Pants = Calça"
+        },
+        {
+          "id": "5-5",
+          "portugues": "bermuda",
+          "english": "shorts",
+          "audio": "",
+          "hint": "Shorts = Bermuda"
+        },
+        {
+          "id": "5-6",
+          "portugues": "saia",
+          "english": "skirt",
+          "audio": "",
+          "hint": "Skirt = Saia"
+        },
+        {
+          "id": "5-7",
+          "portugues": "vestido",
+          "english": "dress",
+          "audio": "",
+          "hint": "Dress = Vestido"
+        },
+        {
+          "id": "5-8",
+          "portugues": "jaqueta",
+          "english": "jacket",
+          "audio": "",
+          "hint": "Jacket = Jaqueta"
+        },
+        {
+          "id": "5-9",
+          "portugues": "moletom",
+          "english": "hoodie",
+          "audio": "",
+          "hint": "Hoodie = Moletom"
+        },
+        {
+          "id": "5-10",
+          "portugues": "sapatos",
+          "english": "shoes",
+          "audio": "",
+          "hint": "Shoes = Sapatos"
+        },
+        {
+          "id": "5-11",
+          "portugues": "tênis",
+          "english": "sneakers",
+          "audio": "",
+          "hint": "Sneakers = Tênis"
+        },
+        {
+          "id": "5-12",
+          "portugues": "meias",
+          "english": "socks",
+          "audio": "",
+          "hint": "Socks = Meias"
+        },
+        {
+          "id": "5-13",
+          "portugues": "chinelo",
+          "english": "flip-flops",
+          "audio": "",
+          "hint": "Flip-flops = Chinelo"
+        },
+        {
+          "id": "5-14",
+          "portugues": "pijama",
+          "english": "pajamas",
+          "audio": "",
+          "hint": "Pajamas = Pijama"
+        },
+        {
+          "id": "5-15",
+          "portugues": "roupa íntima",
+          "english": "underwear",
+          "audio": "",
+          "hint": "Underwear = Roupa íntima"
+        },
+        {
+          "id": "5-16",
+          "portugues": "sutiã",
+          "english": "bra",
+          "audio": "",
+          "hint": "Bra = Sutiã"
+        },
+        {
+          "id": "5-17",
+          "portugues": "cinto",
+          "english": "belt",
+          "audio": "",
+          "hint": "Belt = Cinto"
+        },
+        {
+          "id": "5-18",
+          "portugues": "boné",
+          "english": "cap",
+          "audio": "",
+          "hint": "Cap = Boné"
+        },
+        {
+          "id": "5-19",
+          "portugues": "chapéu",
+          "english": "hat",
+          "audio": "",
+          "hint": "Hat = Chapéu"
+        },
+        {
+          "id": "5-20",
+          "portugues": "luvas",
+          "english": "gloves",
+          "audio": "",
+          "hint": "Gloves = Luvas"
+        }
+      ]
+    }
+  ]
+}
