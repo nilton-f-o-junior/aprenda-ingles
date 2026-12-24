@@ -9,140 +9,160 @@
           "english": "the",
           "portugues": "o",
           "audio": "/src/assets/audio/vocabulary-portugues/module-01/the.mp3",
-          "hint": "O / a / os / as = The"
+          "hint": "O / a / os / as = The",
+          "phrase": "The book is on the table."
         },
         {
           "id": "1-2",
           "english": "be",
           "portugues": "ser",
           "audio": "/src/assets/audio/vocabulary-portugues/module-01/be.mp3",
-          "hint": "Ser / estar = Be"
+          "hint": "Ser / estar = Be",
+          "phrase": "I want to be happy."
         },
         {
           "id": "1-3",
           "english": "to",
           "portugues": "para",
           "audio": "/src/assets/audio/vocabulary-portugues/module-01/to.mp3",
-          "hint": "Para / a = To"
+          "hint": "Para / a = To",
+          "phrase": "I like to read books."
         },
         {
           "id": "1-4",
           "english": "of",
           "portugues": "de",
           "audio": "/src/assets/audio/vocabulary-portugues/module-01/of.mp3",
-          "hint": "De = Of"
+          "hint": "De = Of",
+          "phrase": "A cup of coffee, please."
         },
         {
           "id": "1-5",
           "english": "and",
           "portugues": "e",
           "audio": "/src/assets/audio/vocabulary-portugues/module-01/and.mp3",
-          "hint": "E = And"
+          "hint": "E = And",
+          "phrase": "I like tea and coffee."
         },
         {
           "id": "1-6",
           "english": "a",
           "portugues": "um",
           "audio": "/src/assets/audio/vocabulary-portugues/module-01/a.mp3",
-          "hint": "Um = A"
+          "hint": "Um = A",
+          "phrase": "I need a pen."
         },
         {
           "id": "1-7",
           "english": "in",
           "portugues": "em",
           "audio": "/src/assets/audio/vocabulary-portugues/module-01/in.mp3",
-          "hint": "Em = In"
+          "hint": "Em = In",
+          "phrase": "The keys are in the bag."
         },
         {
           "id": "1-8",
           "english": "that",
           "portugues": "que",
           "audio": "/src/assets/audio/vocabulary-portugues/module-01/that.mp3",
-          "hint": "Que = That"
+          "hint": "Que = That",
+          "phrase": "I know that answer."
         },
         {
           "id": "1-9",
           "english": "have",
           "portugues": "ter",
           "audio": "/src/assets/audio/vocabulary-portugues/module-01/have.mp3",
-          "hint": "Ter = Have"
+          "hint": "Ter = Have",
+          "phrase": "I have two brothers."
         },
         {
           "id": "1-10",
           "english": "I",
           "portugues": "eu",
           "audio": "/src/assets/audio/vocabulary-portugues/module-01/i.mp3",
-          "hint": "Eu = I"
+          "hint": "Eu = I",
+          "phrase": "I study English every day."
         },
         {
           "id": "1-11",
           "english": "it",
           "portugues": "ele",
           "audio": "/src/assets/audio/vocabulary-portugues/module-01/it.mp3",
-          "hint": "Ele / ela / isso = It"
+          "hint": "Ele / ela / isso = It",
+          "phrase": "It is a beautiful day."
         },
         {
           "id": "1-12",
           "english": "for",
           "portugues": "por",
           "audio": "/src/assets/audio/vocabulary-portugues/module-01/for.mp3",
-          "hint": "Por = For"
+          "hint": "Por = For",
+          "phrase": "This gift is for you."
         },
         {
           "id": "1-13",
           "english": "not",
           "portugues": "não",
           "audio": "/src/assets/audio/vocabulary-portugues/module-01/not.mp3",
-          "hint": "Não = Not"
+          "hint": "Não = Not",
+          "phrase": "I am not tired."
         },
         {
           "id": "1-14",
           "english": "on",
           "portugues": "em",
           "audio": "/src/assets/audio/vocabulary-portugues/module-01/on.mp3",
-          "hint": "Em / sobre = On"
+          "hint": "Em / sobre = On",
+          "phrase": "The book is on the desk."
         },
         {
           "id": "1-15",
           "english": "with",
           "portugues": "com",
           "audio": "/src/assets/audio/vocabulary-portugues/module-01/with.mp3",
-          "hint": "Com = With"
+          "hint": "Com = With",
+          "phrase": "I go to school with my friend."
         },
         {
           "id": "1-16",
           "english": "he",
           "portugues": "ele",
           "audio": "/src/assets/audio/vocabulary-portugues/module-01/he.mp3",
-          "hint": "Ele = He"
+          "hint": "Ele = He",
+          "phrase": "He works in a hospital."
         },
         {
           "id": "1-17",
           "english": "as",
           "portugues": "como",
           "audio": "/src/assets/audio/vocabulary-portugues/module-01/as.mp3",
-          "hint": "Como = As"
+          "hint": "Como = As",
+          "phrase": "She works as a teacher."
         },
         {
           "id": "1-18",
           "english": "you",
           "portugues": "você",
           "audio": "/src/assets/audio/vocabulary-portugues/module-01/you.mp3",
-          "hint": "Você = You"
+          "hint": "Você = You",
+          "phrase": "You are my best friend."
         },
         {
           "id": "1-19",
           "english": "do",
           "portugues": "fazer",
           "audio": "/src/assets/audio/vocabulary-portugues/module-01/do.mp3",
-          "hint": "Fazer = Do"
+          "hint": "Fazer = Do",
+          "phrase": "I do my homework at night."
         },
         {
           "id": "1-20",
           "english": "at",
           "portugues": "em",
           "audio": "/src/assets/audio/vocabulary-portugues/module-01/at.mp3",
-          "hint": "Em = At"
+          "hint": "Em = At",
+          "phrase": "We meet at the station."
         }
       ]
     },
@@ -155,140 +175,160 @@
           "english": "this",
           "portugues": "este",
           "audio": "/src/assets/audio/vocabulary-portugues/module-02/this.mp3",
-          "hint": "Este / esta / isto = This"
+          "hint": "Este / esta / isto = This",
+          "phrase": "This is my new phone."
         },
         {
           "id": "2-2",
           "english": "but",
           "portugues": "mas",
           "audio": "/src/assets/audio/vocabulary-portugues/module-02/but.mp3",
-          "hint": "Mas = But"
+          "hint": "Mas = But",
+          "phrase": "I am tired, but I am happy."
         },
         {
           "id": "2-3",
           "english": "his",
           "portugues": "dele",
           "audio": "/src/assets/audio/vocabulary-portugues/module-02/his.mp3",
-          "hint": "Dele = His"
+          "hint": "Dele = His",
+          "phrase": "His name is John."
         },
         {
           "id": "2-4",
           "english": "by",
           "portugues": "por",
           "audio": "/src/assets/audio/vocabulary-portugues/module-02/by.mp3",
-          "hint": "Por = By"
+          "hint": "Por = By",
+          "phrase": "I travel by bus."
         },
         {
           "id": "2-5",
           "english": "from",
           "portugues": "de",
           "audio": "/src/assets/audio/vocabulary-portugues/module-02/from.mp3",
-          "hint": "De = From"
+          "hint": "De = From",
+          "phrase": "She is from Brazil."
         },
         {
           "id": "2-6",
           "english": "they",
           "portugues": "eles",
           "audio": "/src/assets/audio/vocabulary-portugues/module-02/they.mp3",
-          "hint": "Eles = They"
+          "hint": "Eles = They",
+          "phrase": "They play soccer on Sundays."
         },
         {
           "id": "2-7",
           "english": "we",
           "portugues": "nós",
           "audio": "/src/assets/audio/vocabulary-portugues/module-02/we.mp3",
-          "hint": "Nós = We"
+          "hint": "Nós = We",
+          "phrase": "We live in a small city."
         },
         {
           "id": "2-8",
           "english": "say",
           "portugues": "dizer",
           "audio": "/src/assets/audio/vocabulary-portugues/module-02/say.mp3",
-          "hint": "Dizer = Say"
+          "hint": "Dizer = Say",
+          "phrase": "Please say your name."
         },
         {
           "id": "2-9",
           "english": "her",
           "portugues": "dela",
           "audio": "/src/assets/audio/vocabulary-portugues/module-02/her.mp3",
-          "hint": "Dela / a / lhe = Her"
+          "hint": "Dela / a / lhe = Her",
+          "phrase": "Her smile is beautiful."
         },
         {
           "id": "2-10",
           "english": "she",
           "portugues": "ela",
           "audio": "/src/assets/audio/vocabulary-portugues/module-02/she.mp3",
-          "hint": "Ela = She"
+          "hint": "Ela = She",
+          "phrase": "She reads a book every week."
         },
         {
           "id": "2-11",
           "english": "or",
           "portugues": "ou",
           "audio": "/src/assets/audio/vocabulary-portugues/module-02/or.mp3",
-          "hint": "Ou = Or"
+          "hint": "Ou = Or",
+          "phrase": "Would you like tea or coffee?"
         },
         {
           "id": "2-12",
           "english": "an",
           "portugues": "um",
           "audio": "/src/assets/audio/vocabulary-portugues/module-02/an.mp3",
-          "hint": "Um = An"
+          "hint": "Um = An",
+          "phrase": "I ate an apple."
         },
         {
           "id": "2-13",
           "english": "will",
           "portugues": "irá",
           "audio": "/src/assets/audio/vocabulary-portugues/module-02/will.mp3",
-          "hint": "Irá / vai = Will"
+          "hint": "Irá / vai = Will",
+          "phrase": "I will call you tomorrow."
         },
         {
           "id": "2-14",
           "english": "my",
           "portugues": "meu",
           "audio": "/src/assets/audio/vocabulary-portugues/module-02/my.mp3",
-          "hint": "Meu = My"
+          "hint": "Meu = My",
+          "phrase": "My family is very important."
         },
         {
           "id": "2-15",
           "english": "one",
           "portugues": "um",
           "audio": "/src/assets/audio/vocabulary-portugues/module-02/one.mp3",
-          "hint": "Um = One"
+          "hint": "Um = One",
+          "phrase": "I have one sister."
         },
         {
           "id": "2-16",
           "english": "all",
           "portugues": "tudo",
           "audio": "/src/assets/audio/vocabulary-portugues/module-02/all.mp3",
-          "hint": "Tudo = All"
+          "hint": "Tudo = All",
+          "phrase": "All the students are here."
         },
         {
           "id": "2-17",
           "english": "would",
           "portugues": "iria",
           "audio": "/src/assets/audio/vocabulary-portugues/module-02/would.mp3",
-          "hint": "Iria = Would"
+          "hint": "Iria = Would",
+          "phrase": "I would like some water."
         },
         {
           "id": "2-18",
           "english": "there",
           "portugues": "lá",
           "audio": "/src/assets/audio/vocabulary-portugues/module-02/there.mp3",
-          "hint": "Lá = There"
+          "hint": "Lá = There",
+          "phrase": "There is a park near my house."
         },
         {
           "id": "2-19",
           "english": "their",
           "portugues": "deles",
           "audio": "/src/assets/audio/vocabulary-portugues/module-02/their.mp3",
-          "hint": "Deles = Their"
+          "hint": "Deles = Their",
+          "phrase": "Their house is very big."
         },
         {
           "id": "2-20",
           "english": "what",
           "portugues": "o que",
           "audio": "/src/assets/audio/vocabulary-portugues/module-02/what.mp3",
-          "hint": "O que = What"
+          "hint": "O que = What",
+          "phrase": "What is your favorite color?"
         }
       ]
     },
@@ -301,140 +341,160 @@
           "english": "so",
           "portugues": "então",
           "audio": "/src/assets/audio/vocabulary-portugues/module-03/so.mp3",
-          "hint": "Então / tão / assim = So"
+          "hint": "Então / tão / assim = So",
+          "phrase": "It was late, so I went home."
         },
         {
           "id": "3-2",
           "english": "up",
           "portugues": "para cima",
           "audio": "/src/assets/audio/vocabulary-portugues/module-03/up.mp3",
-          "hint": "Para cima / em cima = Up"
+          "hint": "Para cima / em cima = Up",
+          "phrase": "Please stand up."
         },
         {
           "id": "3-3",
           "english": "out",
           "portugues": "fora",
           "audio": "/src/assets/audio/vocabulary-portugues/module-03/out.mp3",
-          "hint": "Fora = Out"
+          "hint": "Fora = Out",
+          "phrase": "We eat dinner out on Fridays."
         },
         {
           "id": "3-4",
           "english": "if",
           "portugues": "se",
           "audio": "/src/assets/audio/vocabulary-portugues/module-03/if.mp3",
-          "hint": "Se = If"
+          "hint": "Se = If",
+          "phrase": "If it rains, I will stay home."
         },
         {
           "id": "3-5",
           "english": "about",
           "portugues": "sobre",
           "audio": "/src/assets/audio/vocabulary-portugues/module-03/about.mp3",
-          "hint": "Sobre = About"
+          "hint": "Sobre = About",
+          "phrase": "I am reading a book about history."
         },
         {
           "id": "3-6",
           "english": "who",
           "portugues": "quem",
           "audio": "/src/assets/audio/vocabulary-portugues/module-03/who.mp3",
-          "hint": "Quem = Who"
+          "hint": "Quem = Who",
+          "phrase": "Who is that man?"
         },
         {
           "id": "3-7",
           "english": "get",
           "portugues": "obter",
           "audio": "/src/assets/audio/vocabulary-portugues/module-03/get.mp3",
-          "hint": "Obter / receber / pegar / ficar = Get"
+          "hint": "Obter / receber / pegar / ficar = Get",
+          "phrase": "I get up at six o'clock."
         },
         {
           "id": "3-8",
           "english": "which",
           "portugues": "qual",
           "audio": "/src/assets/audio/vocabulary-portugues/module-03/which.mp3",
-          "hint": "Qual = Which"
+          "hint": "Qual = Which",
+          "phrase": "Which color do you prefer?"
         },
         {
           "id": "3-9",
           "english": "go",
           "portugues": "ir",
           "audio": "/src/assets/audio/vocabulary-portugues/module-03/go.mp3",
-          "hint": "Ir = Go"
+          "hint": "Ir = Go",
+          "phrase": "Let's go to the park."
         },
         {
           "id": "3-10",
           "english": "me",
           "portugues": "me",
           "audio": "/src/assets/audio/vocabulary-portugues/module-03/me.mp3",
-          "hint": "Me / mim = Me"
+          "hint": "Me / mim = Me",
+          "phrase": "Please give me a glass of water."
         },
         {
           "id": "3-11",
           "english": "when",
           "portugues": "quando",
           "audio": "/src/assets/audio/vocabulary-portugues/module-03/when.mp3",
-          "hint": "Quando = When"
+          "hint": "Quando = When",
+          "phrase": "When does the class start?"
         },
         {
           "id": "3-12",
           "english": "make",
           "portugues": "fazer",
           "audio": "/src/assets/audio/vocabulary-portugues/module-03/make.mp3",
-          "hint": "Fazer / criar / produzir = Make"
+          "hint": "Fazer / criar / produzir = Make",
+          "phrase": "I make breakfast every morning."
         },
         {
           "id": "3-13",
           "english": "can",
           "portugues": "poder",
           "audio": "/src/assets/audio/vocabulary-portugues/module-03/can.mp3",
-          "hint": "Poder = Can"
+          "hint": "Poder = Can",
+          "phrase": "I can swim very well."
         },
         {
           "id": "3-14",
           "english": "like",
           "portugues": "gostar",
           "audio": "/src/assets/audio/vocabulary-portugues/module-03/like.mp3",
-          "hint": "Gostar / como = Like"
+          "hint": "Gostar / como = Like",
+          "phrase": "I like chocolate ice cream."
         },
         {
           "id": "3-15",
           "english": "time",
           "portugues": "tempo",
           "audio": "/src/assets/audio/vocabulary-portugues/module-03/time.mp3",
-          "hint": "Tempo = Time"
+          "hint": "Tempo = Time",
+          "phrase": "What time is it?"
         },
         {
           "id": "3-16",
           "english": "no",
           "portugues": "não",
           "audio": "/src/assets/audio/vocabulary-portugues/module-03/no.mp3",
-          "hint": "Não = No"
+          "hint": "Não = No",
+          "phrase": "There is no milk in the fridge."
         },
         {
           "id": "3-17",
           "english": "just",
           "portugues": "apenas",
           "audio": "/src/assets/audio/vocabulary-portugues/module-03/just.mp3",
-          "hint": "Apenas / só / justo = Just"
+          "hint": "Apenas / só / justo = Just",
+          "phrase": "I just need five minutes."
         },
         {
           "id": "3-18",
           "english": "him",
           "portugues": "o",
           "audio": "/src/assets/audio/vocabulary-portugues/module-03/him.mp3",
-          "hint": "O / lhe / ele = Him"
+          "hint": "O / lhe / ele = Him",
+          "phrase": "I saw him at the market."
         },
         {
           "id": "3-19",
           "english": "know",
           "portugues": "saber",
           "audio": "/src/assets/audio/vocabulary-portugues/module-03/know.mp3",
-          "hint": "Saber = Know"
+          "hint": "Saber = Know",
+          "phrase": "I know the answer."
         },
         {
           "id": "3-20",
           "english": "take",
           "portugues": "pegar",
           "audio": "/src/assets/audio/vocabulary-portugues/module-03/take.mp3",
-          "hint": "Pegar / levar / tomar = Take"
+          "hint": "Pegar / levar / tomar = Take",
+          "phrase": "Please take this umbrella."
         }
       ]
     },
@@ -447,140 +507,160 @@
           "english": "person",
           "portugues": "pessoa",
           "audio": "/src/assets/audio/vocabulary-portugues/module-04/person.mp3",
-          "hint": "Pessoa = Person"
+          "hint": "Pessoa = Person",
+          "phrase": "She is a very kind person."
         },
         {
           "id": "4-2",
           "english": "into",
           "portugues": "em",
           "audio": "/src/assets/audio/vocabulary-portugues/module-04/into.mp3",
-          "hint": "Em / para dentro de = Into"
+          "hint": "Em / para dentro de = Into",
+          "phrase": "The cat jumped into the box."
         },
         {
           "id": "4-3",
           "english": "year",
           "portugues": "ano",
           "audio": "/src/assets/audio/vocabulary-portugues/module-04/year.mp3",
-          "hint": "Ano = Year"
+          "hint": "Ano = Year",
+          "phrase": "This year I will learn English."
         },
         {
           "id": "4-4",
           "english": "your",
           "portugues": "seu",
           "audio": "/src/assets/audio/vocabulary-portugues/module-04/your.mp3",
-          "hint": "Seu / teu / de você = Your"
+          "hint": "Seu / teu / de você = Your",
+          "phrase": "What is your name?"
         },
         {
           "id": "4-5",
           "english": "good",
           "portugues": "bom",
           "audio": "/src/assets/audio/vocabulary-portugues/module-04/good.mp3",
-          "hint": "Bom = Good"
+          "hint": "Bom = Good",
+          "phrase": "This is a good idea."
         },
         {
           "id": "4-6",
           "english": "some",
           "portugues": "algum",
           "audio": "/src/assets/audio/vocabulary-portugues/module-04/some.mp3",
-          "hint": "Algum / alguns = Some"
+          "hint": "Algum / alguns = Some",
+          "phrase": "I need some help."
         },
         {
           "id": "4-7",
           "english": "could",
           "portugues": "poderia",
           "audio": "/src/assets/audio/vocabulary-portugues/module-04/could.mp3",
-          "hint": "Poderia = Could"
+          "hint": "Poderia = Could",
+          "phrase": "Could you help me, please?"
         },
         {
           "id": "4-8",
           "english": "them",
           "portugues": "os",
           "audio": "/src/assets/audio/vocabulary-portugues/module-04/them.mp3",
-          "hint": "Os / as / lhes / eles = Them"
+          "hint": "Os / as / lhes / eles = Them",
+          "phrase": "I gave the books to them."
         },
         {
           "id": "4-9",
           "english": "see",
           "portugues": "ver",
           "audio": "/src/assets/audio/vocabulary-portugues/module-04/see.mp3",
-          "hint": "Ver = See"
+          "hint": "Ver = See",
+          "phrase": "I can see the mountains from here."
         },
         {
           "id": "4-10",
           "english": "other",
           "portugues": "outro",
           "audio": "/src/assets/audio/vocabulary-portugues/module-04/other.mp3",
-          "hint": "Outro = Other"
+          "hint": "Outro = Other",
+          "phrase": "Do you have any other questions?"
         },
         {
           "id": "4-11",
           "english": "than",
           "portugues": "do que",
           "audio": "/src/assets/audio/vocabulary-portugues/module-04/than.mp3",
-          "hint": "Do que = Than"
+          "hint": "Do que = Than",
+          "phrase": "She is taller than her sister."
         },
         {
           "id": "4-12",
           "english": "then",
           "portugues": "então",
           "audio": "/src/assets/audio/vocabulary-portugues/module-04/then.mp3",
-          "hint": "Então = Then"
+          "hint": "Então = Then",
+          "phrase": "Finish your homework, then you can play."
         },
         {
           "id": "4-13",
           "english": "now",
           "portugues": "agora",
           "audio": "/src/assets/audio/vocabulary-portugues/module-04/now.mp3",
-          "hint": "Agora = Now"
+          "hint": "Agora = Now",
+          "phrase": "I am busy right now."
         },
         {
           "id": "4-14",
           "english": "look",
           "portugues": "olhar",
           "audio": "/src/assets/audio/vocabulary-portugues/module-04/look.mp3",
-          "hint": "Olhar = Look"
+          "hint": "Olhar = Look",
+          "phrase": "Look at that beautiful bird!"
         },
         {
           "id": "4-15",
           "english": "only",
           "portugues": "só",
           "audio": "/src/assets/audio/vocabulary-portugues/module-04/only.mp3",
-          "hint": "Só = Only"
+          "hint": "Só = Only",
+          "phrase": "I have only one ticket."
         },
         {
           "id": "4-16",
           "english": "come",
           "portugues": "vir",
           "audio": "/src/assets/audio/vocabulary-portugues/module-04/come.mp3",
-          "hint": "Vir = Come"
+          "hint": "Vir = Come",
+          "phrase": "Please come to my house."
         },
         {
           "id": "4-17",
           "english": "its",
           "portugues": "seu",
           "audio": "/src/assets/audio/vocabulary-portugues/module-04/its.mp3",
-          "hint": "Seu / sua / dele / dela = Its"
+          "hint": "Seu / sua / dele / dela = Its",
+          "phrase": "The dog wagged its tail."
         },
         {
           "id": "4-18",
           "english": "over",
           "portugues": "sobre",
           "audio": "/src/assets/audio/vocabulary-portugues/module-04/over.mp3",
-          "hint": "Sobre / por cima / acima = Over"
+          "hint": "Sobre / por cima / acima = Over",
+          "phrase": "The bird flew over the lake."
         },
         {
           "id": "4-19",
           "english": "think",
           "portugues": "pensar",
           "audio": "/src/assets/audio/vocabulary-portugues/module-04/think.mp3",
-          "hint": "Pensar / achar = Think"
+          "hint": "Pensar / achar = Think",
+          "phrase": "I think this movie is great."
         },
         {
           "id": "4-20",
           "english": "also",
           "portugues": "também",
           "audio": "/src/assets/audio/vocabulary-portugues/module-04/also.mp3",
-          "hint": "Também = Also"
+          "hint": "Também = Also",
+          "phrase": "She also speaks French."
         }
       ]
     },
@@ -593,140 +673,160 @@
           "english": "back",
           "portugues": "voltar",
           "audio": "/src/assets/audio/vocabulary-portugues/module-05/back.mp3",
-          "hint": "Voltar / de volta / costas = Back"
+          "hint": "Voltar / de volta / costas = Back",
+          "phrase": "I will be back in a minute."
         },
         {
           "id": "5-2",
           "english": "after",
           "portugues": "depois",
           "audio": "/src/assets/audio/vocabulary-portugues/module-05/after.mp3",
-          "hint": "Depois = After"
+          "hint": "Depois = After",
+          "phrase": "We went home after the movie."
         },
         {
           "id": "5-3",
           "english": "use",
           "portugues": "usar",
           "audio": "/src/assets/audio/vocabulary-portugues/module-05/use.mp3",
-          "hint": "Usar = Use"
+          "hint": "Usar = Use",
+          "phrase": "Can I use your phone?"
         },
         {
           "id": "5-4",
           "english": "two",
           "portugues": "dois",
           "audio": "/src/assets/audio/vocabulary-portugues/module-05/two.mp3",
-          "hint": "Dois = Two"
+          "hint": "Dois = Two",
+          "phrase": "I have two cats."
         },
         {
           "id": "5-5",
           "english": "how",
           "portugues": "como",
           "audio": "/src/assets/audio/vocabulary-portugues/module-05/how.mp3",
-          "hint": "Como = How"
+          "hint": "Como = How",
+          "phrase": "How are you today?"
         },
         {
           "id": "5-6",
           "english": "our",
           "portugues": "nosso",
           "audio": "/src/assets/audio/vocabulary-portugues/module-05/our.mp3",
-          "hint": "Nosso = Our"
+          "hint": "Nosso = Our",
+          "phrase": "Our school is near the park."
         },
         {
           "id": "5-7",
           "english": "work",
           "portugues": "trabalho",
           "audio": "/src/assets/audio/vocabulary-portugues/module-05/work.mp3",
-          "hint": "Trabalho = Work"
+          "hint": "Trabalho = Work",
+          "phrase": "I work from Monday to Friday."
         },
         {
           "id": "5-8",
           "english": "first",
           "portugues": "primeiro",
           "audio": "/src/assets/audio/vocabulary-portugues/module-05/first.mp3",
-          "hint": "Primeiro = First"
+          "hint": "Primeiro = First",
+          "phrase": "This is my first English class."
         },
         {
           "id": "5-9",
           "english": "well",
           "portugues": "bem",
           "audio": "/src/assets/audio/vocabulary-portugues/module-05/well.mp3",
-          "hint": "Bem = Well"
+          "hint": "Bem = Well",
+          "phrase": "She sings very well."
         },
         {
           "id": "5-10",
           "english": "way",
           "portugues": "caminho",
           "audio": "/src/assets/audio/vocabulary-portugues/module-05/way.mp3",
-          "hint": "Caminho / maneira / jeito = Way"
+          "hint": "Caminho / maneira / jeito = Way",
+          "phrase": "This is the way to the station."
         },
         {
           "id": "5-11",
           "english": "even",
           "portugues": "até",
           "audio": "/src/assets/audio/vocabulary-portugues/module-05/even.mp3",
-          "hint": "Até / mesmo = Even"
+          "hint": "Até / mesmo = Even",
+          "phrase": "He even finished the difficult exercise."
         },
         {
           "id": "5-12",
           "english": "new",
           "portugues": "novo",
           "audio": "/src/assets/audio/vocabulary-portugues/module-05/new.mp3",
-          "hint": "Novo = New"
+          "hint": "Novo = New",
+          "phrase": "I bought a new jacket."
         },
         {
           "id": "5-13",
           "english": "want",
           "portugues": "querer",
           "audio": "/src/assets/audio/vocabulary-portugues/module-05/want.mp3",
-          "hint": "Querer = Want"
+          "hint": "Querer = Want",
+          "phrase": "I want a cup of tea."
         },
         {
           "id": "5-14",
           "english": "because",
           "portugues": "porque",
           "audio": "/src/assets/audio/vocabulary-portugues/module-05/because.mp3",
-          "hint": "Porque = Because"
+          "hint": "Porque = Because",
+          "phrase": "I stayed home because it was raining."
         },
         {
           "id": "5-15",
           "english": "any",
           "portugues": "qualquer",
           "audio": "/src/assets/audio/vocabulary-portugues/module-05/any.mp3",
-          "hint": "Qualquer / algum / nenhum = Any"
+          "hint": "Qualquer / algum / nenhum = Any",
+          "phrase": "Do you have any questions?"
         },
         {
           "id": "5-16",
           "english": "these",
           "portugues": "estes",
           "audio": "/src/assets/audio/vocabulary-portugues/module-05/these.mp3",
-          "hint": "Estes = These"
+          "hint": "Estes = These",
+          "phrase": "These shoes are very comfortable."
         },
         {
           "id": "5-17",
           "english": "give",
           "portugues": "dar",
           "audio": "/src/assets/audio/vocabulary-portugues/module-05/give.mp3",
-          "hint": "Dar = Give"
+          "hint": "Dar = Give",
+          "phrase": "Please give me the keys."
         },
         {
           "id": "5-18",
           "english": "day",
           "portugues": "dia",
           "audio": "/src/assets/audio/vocabulary-portugues/module-05/day.mp3",
-          "hint": "Dia = Day"
+          "hint": "Dia = Day",
+          "phrase": "It is a sunny day."
         },
         {
           "id": "5-19",
           "english": "most",
           "portugues": "a maioria",
           "audio": "/src/assets/audio/vocabulary-portugues/module-05/most.mp3",
-          "hint": "A maioria / mais = Most"
+          "hint": "A maioria / mais = Most",
+          "phrase": "Most people like music."
         },
         {
           "id": "5-20",
           "english": "us",
           "portugues": "nos",
           "audio": "/src/assets/audio/vocabulary-portugues/module-05/us.mp3",
-          "hint": "Nos / nós = Us"
+          "hint": "Nos / nós = Us",
+          "phrase": "Please come with us."
         }
       ]
     },
@@ -739,140 +839,160 @@
           "english": "people",
           "portugues": "pessoas",
           "audio": "/src/assets/audio/vocabulary-portugues/module-06/people.mp3",
-          "hint": "Pessoas = People"
+          "hint": "Pessoas = People",
+          "phrase": "Many people live in this city."
         },
         {
           "id": "6-2",
           "english": "find",
           "portugues": "encontrar",
           "audio": "/src/assets/audio/vocabulary-portugues/module-06/find.mp3",
-          "hint": "Encontrar = Find"
+          "hint": "Encontrar = Find",
+          "phrase": "I cannot find my keys."
         },
         {
           "id": "6-3",
           "english": "tell",
           "portugues": "contar",
           "audio": "/src/assets/audio/vocabulary-portugues/module-06/tell.mp3",
-          "hint": "Contar / dizer = Tell"
+          "hint": "Contar / dizer = Tell",
+          "phrase": "Please tell me the truth."
         },
         {
           "id": "6-4",
           "english": "ask",
           "portugues": "perguntar",
           "audio": "/src/assets/audio/vocabulary-portugues/module-06/ask.mp3",
-          "hint": "Perguntar = Ask"
+          "hint": "Perguntar = Ask",
+          "phrase": "You can ask me any question."
         },
         {
           "id": "6-5",
           "english": "seem",
           "portugues": "parecer",
           "audio": "/src/assets/audio/vocabulary-portugues/module-06/seem.mp3",
-          "hint": "Parecer = Seem"
+          "hint": "Parecer = Seem",
+          "phrase": "You seem very happy today."
         },
         {
           "id": "6-6",
           "english": "feel",
           "portugues": "sentir",
           "audio": "/src/assets/audio/vocabulary-portugues/module-06/feel.mp3",
-          "hint": "Sentir = Feel"
+          "hint": "Sentir = Feel",
+          "phrase": "I feel tired today."
         },
         {
           "id": "6-7",
           "english": "try",
           "portugues": "tentar",
           "audio": "/src/assets/audio/vocabulary-portugues/module-06/try.mp3",
-          "hint": "Tentar = Try"
+          "hint": "Tentar = Try",
+          "phrase": "I will try my best."
         },
         {
           "id": "6-8",
           "english": "leave",
           "portugues": "sair",
           "audio": "/src/assets/audio/vocabulary-portugues/module-06/leave.mp3",
-          "hint": "Sair / deixar = Leave"
+          "hint": "Sair / deixar = Leave",
+          "phrase": "We leave for school at seven."
         },
         {
           "id": "6-9",
           "english": "call",
           "portugues": "chamar",
           "audio": "/src/assets/audio/vocabulary-portugues/module-06/call.mp3",
-          "hint": "Chamar / ligar = Call"
+          "hint": "Chamar / ligar = Call",
+          "phrase": "I will call you tonight."
         },
         {
           "id": "6-10",
           "english": "help",
           "portugues": "ajudar",
           "audio": "/src/assets/audio/vocabulary-portugues/module-06/help.mp3",
-          "hint": "Ajudar = Help"
+          "hint": "Ajudar = Help",
+          "phrase": "Can you help me with this?"
         },
         {
           "id": "6-11",
           "english": "talk",
           "portugues": "falar",
           "audio": "/src/assets/audio/vocabulary-portugues/module-06/talk.mp3",
-          "hint": "Falar = Talk"
+          "hint": "Falar = Talk",
+          "phrase": "Let's talk about the plan."
         },
         {
           "id": "6-12",
           "english": "turn",
           "portugues": "virar",
           "audio": "/src/assets/audio/vocabulary-portugues/module-06/turn.mp3",
-          "hint": "Virar = Turn"
+          "hint": "Virar = Turn",
+          "phrase": "Turn left at the corner."
         },
         {
           "id": "6-13",
           "english": "start",
           "portugues": "começar",
           "audio": "/src/assets/audio/vocabulary-portugues/module-06/start.mp3",
-          "hint": "Começar = Start"
+          "hint": "Começar = Start",
+          "phrase": "The class will start soon."
         },
         {
           "id": "6-14",
           "english": "show",
           "portugues": "mostrar",
           "audio": "/src/assets/audio/vocabulary-portugues/module-06/show.mp3",
-          "hint": "Mostrar = Show"
+          "hint": "Mostrar = Show",
+          "phrase": "Please show me your ticket."
         },
         {
           "id": "6-15",
           "english": "hear",
           "portugues": "ouvir",
           "audio": "/src/assets/audio/vocabulary-portugues/module-06/hear.mp3",
-          "hint": "Ouvir = Hear"
+          "hint": "Ouvir = Hear",
+          "phrase": "I can hear the music."
         },
         {
           "id": "6-16",
           "english": "play",
           "portugues": "brincar",
           "audio": "/src/assets/audio/vocabulary-portugues/module-06/play.mp3",
-          "hint": "Brincar / jogar / tocar = Play"
+          "hint": "Brincar / jogar / tocar = Play",
+          "phrase": "The children play in the park."
         },
         {
           "id": "6-17",
           "english": "run",
           "portugues": "correr",
           "audio": "/src/assets/audio/vocabulary-portugues/module-06/run.mp3",
-          "hint": "Correr = Run"
+          "hint": "Correr = Run",
+          "phrase": "I run every morning."
         },
         {
           "id": "6-18",
           "english": "move",
           "portugues": "mover",
           "audio": "/src/assets/audio/vocabulary-portugues/module-06/move.mp3",
-          "hint": "Mover = Move"
+          "hint": "Mover = Move",
+          "phrase": "Please move the chair."
         },
         {
           "id": "6-19",
           "english": "live",
           "portugues": "viver",
           "audio": "/src/assets/audio/vocabulary-portugues/module-06/live.mp3",
-          "hint": "Viver = Live"
+          "hint": "Viver = Live",
+          "phrase": "They live in a small apartment."
         },
         {
           "id": "6-20",
           "english": "believe",
           "portugues": "acreditar",
           "audio": "/src/assets/audio/vocabulary-portugues/module-06/believe.mp3",
-          "hint": "Acreditar = Believe"
+          "hint": "Acreditar = Believe",
+          "phrase": "I believe in you."
         }
       ]
     },
@@ -885,140 +1005,160 @@
           "english": "hold",
           "portugues": "segurar",
           "audio": "/src/assets/audio/vocabulary-portugues/module-07/hold.mp3",
-          "hint": "Segurar = Hold"
+          "hint": "Segurar = Hold",
+          "phrase": "Please hold my bag for a moment."
         },
         {
           "id": "7-2",
           "english": "bring",
           "portugues": "trazer",
           "audio": "/src/assets/audio/vocabulary-portugues/module-07/bring.mp3",
-          "hint": "Trazer = Bring"
+          "hint": "Trazer = Bring",
+          "phrase": "Can you bring me some water?"
         },
         {
           "id": "7-3",
           "english": "happen",
           "portugues": "acontecer",
           "audio": "/src/assets/audio/vocabulary-portugues/module-07/happen.mp3",
-          "hint": "Acontecer = Happen"
+          "hint": "Acontecer = Happen",
+          "phrase": "What will happen tomorrow?"
         },
         {
           "id": "7-4",
           "english": "write",
           "portugues": "escrever",
           "audio": "/src/assets/audio/vocabulary-portugues/module-07/write.mp3",
-          "hint": "Escrever = Write"
+          "hint": "Escrever = Write",
+          "phrase": "I write a letter to my friend."
         },
         {
           "id": "7-5",
           "english": "provide",
           "portugues": "fornecer",
           "audio": "/src/assets/audio/vocabulary-portugues/module-07/provide.mp3",
-          "hint": "Fornecer = Provide"
+          "hint": "Fornecer = Provide",
+          "phrase": "The school will provide the books."
         },
         {
           "id": "7-6",
           "english": "sit",
           "portugues": "sentar-se",
           "audio": "/src/assets/audio/vocabulary-portugues/module-07/sit.mp3",
-          "hint": "Sentar-se = Sit"
+          "hint": "Sentar-se = Sit",
+          "phrase": "Please sit here."
         },
         {
           "id": "7-7",
           "english": "stand",
           "portugues": "ficar de pé",
           "audio": "/src/assets/audio/vocabulary-portugues/module-07/stand.mp3",
-          "hint": "Ficar de pé = Stand"
+          "hint": "Ficar de pé = Stand",
+          "phrase": "We stand in line for the bus."
         },
         {
           "id": "7-8",
           "english": "lose",
           "portugues": "perder",
           "audio": "/src/assets/audio/vocabulary-portugues/module-07/lose.mp3",
-          "hint": "Perder = Lose"
+          "hint": "Perder = Lose",
+          "phrase": "Do not lose your keys."
         },
         {
           "id": "7-9",
           "english": "pay",
           "portugues": "pagar",
           "audio": "/src/assets/audio/vocabulary-portugues/module-07/pay.mp3",
-          "hint": "Pagar = Pay"
+          "hint": "Pagar = Pay",
+          "phrase": "I will pay for dinner."
         },
         {
           "id": "7-10",
           "english": "meet",
           "portugues": "conhecer",
           "audio": "/src/assets/audio/vocabulary-portugues/module-07/meet.mp3",
-          "hint": "Conhecer / encontrar-se = Meet"
+          "hint": "Conhecer / encontrar-se = Meet",
+          "phrase": "Let's meet at the coffee shop."
         },
         {
           "id": "7-11",
           "english": "include",
           "portugues": "incluir",
           "audio": "/src/assets/audio/vocabulary-portugues/module-07/include.mp3",
-          "hint": "Incluir = Include"
+          "hint": "Incluir = Include",
+          "phrase": "The price will include breakfast."
         },
         {
           "id": "7-12",
           "english": "continue",
           "portugues": "continuar",
           "audio": "/src/assets/audio/vocabulary-portugues/module-07/continue.mp3",
-          "hint": "Continuar = Continue"
+          "hint": "Continuar = Continue",
+          "phrase": "Please continue reading."
         },
         {
           "id": "7-13",
           "english": "set",
           "portugues": "definir",
           "audio": "/src/assets/audio/vocabulary-portugues/module-07/set.mp3",
-          "hint": "Definir / colocar / ajustar = Set"
+          "hint": "Definir / colocar / ajustar = Set",
+          "phrase": "I set the alarm for six o'clock."
         },
         {
           "id": "7-14",
           "english": "learn",
           "portugues": "aprender",
           "audio": "/src/assets/audio/vocabulary-portugues/module-07/learn.mp3",
-          "hint": "Aprender = Learn"
+          "hint": "Aprender = Learn",
+          "phrase": "I want to learn English."
         },
         {
           "id": "7-15",
           "english": "change",
           "portugues": "mudar",
           "audio": "/src/assets/audio/vocabulary-portugues/module-07/change.mp3",
-          "hint": "Mudar = Change"
+          "hint": "Mudar = Change",
+          "phrase": "I need to change my shirt."
         },
         {
           "id": "7-16",
           "english": "lead",
           "portugues": "liderar",
           "audio": "/src/assets/audio/vocabulary-portugues/module-07/lead.mp3",
-          "hint": "Liderar = Lead"
+          "hint": "Liderar = Lead",
+          "phrase": "This road will lead to the city."
         },
         {
           "id": "7-17",
           "english": "understand",
           "portugues": "entender",
           "audio": "/src/assets/audio/vocabulary-portugues/module-07/understand.mp3",
-          "hint": "Entender = Understand"
+          "hint": "Entender = Understand",
+          "phrase": "I understand the question."
         },
         {
           "id": "7-18",
           "english": "watch",
           "portugues": "assistir",
           "audio": "/src/assets/audio/vocabulary-portugues/module-07/watch.mp3",
-          "hint": "Assistir / observar = Watch"
+          "hint": "Assistir / observar = Watch",
+          "phrase": "We watch a movie on Fridays."
         },
         {
           "id": "7-19",
           "english": "follow",
           "portugues": "seguir",
           "audio": "/src/assets/audio/vocabulary-portugues/module-07/follow.mp3",
-          "hint": "Seguir = Follow"
+          "hint": "Seguir = Follow",
+          "phrase": "Please follow me."
         },
         {
           "id": "7-20",
           "english": "stop",
           "portugues": "parar",
           "audio": "/src/assets/audio/vocabulary-portugues/module-07/stop.mp3",
-          "hint": "Parar = Stop"
+          "hint": "Parar = Stop",
+          "phrase": "The bus will stop here."
         }
       ]
     },
@@ -1031,140 +1171,160 @@
           "english": "create",
           "portugues": "criar",
           "audio": "/src/assets/audio/vocabulary-portugues/module-08/create.mp3",
-          "hint": "Criar = Create"
+          "hint": "Criar = Create",
+          "phrase": "I want to create a website."
         },
         {
           "id": "8-2",
           "english": "speak",
           "portugues": "falar",
           "audio": "/src/assets/audio/vocabulary-portugues/module-08/speak.mp3",
-          "hint": "Falar = Speak"
+          "hint": "Falar = Speak",
+          "phrase": "I speak a little English."
         },
         {
           "id": "8-3",
           "english": "read",
           "portugues": "ler",
           "audio": "/src/assets/audio/vocabulary-portugues/module-08/read.mp3",
-          "hint": "Ler = Read"
+          "hint": "Ler = Read",
+          "phrase": "I read the newspaper every morning."
         },
         {
           "id": "8-4",
           "english": "allow",
           "portugues": "permitir",
           "audio": "/src/assets/audio/vocabulary-portugues/module-08/allow.mp3",
-          "hint": "Permitir = Allow"
+          "hint": "Permitir = Allow",
+          "phrase": "My parents allow me to go out."
         },
         {
           "id": "8-5",
           "english": "add",
           "portugues": "adicionar",
           "audio": "/src/assets/audio/vocabulary-portugues/module-08/add.mp3",
-          "hint": "Adicionar = Add"
+          "hint": "Adicionar = Add",
+          "phrase": "Please add some sugar to the tea."
         },
         {
           "id": "8-6",
           "english": "spend",
           "portugues": "gastar",
           "audio": "/src/assets/audio/vocabulary-portugues/module-08/spend.mp3",
-          "hint": "Gastar = Spend"
+          "hint": "Gastar = Spend",
+          "phrase": "We spend the weekend at home."
         },
         {
           "id": "8-7",
           "english": "grow",
           "portugues": "crescer",
           "audio": "/src/assets/audio/vocabulary-portugues/module-08/grow.mp3",
-          "hint": "Crescer = Grow"
+          "hint": "Crescer = Grow",
+          "phrase": "Plants need water to grow."
         },
         {
           "id": "8-8",
           "english": "open",
           "portugues": "abrir",
           "audio": "/src/assets/audio/vocabulary-portugues/module-08/open.mp3",
-          "hint": "Abrir = Open"
+          "hint": "Abrir = Open",
+          "phrase": "Please open the window."
         },
         {
           "id": "8-9",
           "english": "walk",
           "portugues": "andar",
           "audio": "/src/assets/audio/vocabulary-portugues/module-08/walk.mp3",
-          "hint": "Andar / caminhar = Walk"
+          "hint": "Andar / caminhar = Walk",
+          "phrase": "I walk to school every day."
         },
         {
           "id": "8-10",
           "english": "win",
           "portugues": "vencer",
           "audio": "/src/assets/audio/vocabulary-portugues/module-08/win.mp3",
-          "hint": "Vencer = Win"
+          "hint": "Vencer = Win",
+          "phrase": "I hope we win the game."
         },
         {
           "id": "8-11",
           "english": "offer",
           "portugues": "oferecer",
           "audio": "/src/assets/audio/vocabulary-portugues/module-08/offer.mp3",
-          "hint": "Oferecer = Offer"
+          "hint": "Oferecer = Offer",
+          "phrase": "They offer free coffee."
         },
         {
           "id": "8-12",
           "english": "remember",
           "portugues": "lembrar",
           "audio": "/src/assets/audio/vocabulary-portugues/module-08/remember.mp3",
-          "hint": "Lembrar = Remember"
+          "hint": "Lembrar = Remember",
+          "phrase": "I remember your birthday."
         },
         {
           "id": "8-13",
           "english": "love",
           "portugues": "amar",
           "audio": "/src/assets/audio/vocabulary-portugues/module-08/love.mp3",
-          "hint": "Amar = Love"
+          "hint": "Amar = Love",
+          "phrase": "I love my family."
         },
         {
           "id": "8-14",
           "english": "consider",
           "portugues": "considerar",
           "audio": "/src/assets/audio/vocabulary-portugues/module-08/consider.mp3",
-          "hint": "Considerar = Consider"
+          "hint": "Considerar = Consider",
+          "phrase": "Please consider my idea."
         },
         {
           "id": "8-15",
           "english": "appear",
           "portugues": "aparecer",
           "audio": "/src/assets/audio/vocabulary-portugues/module-08/appear.mp3",
-          "hint": "Aparecer = Appear"
+          "hint": "Aparecer = Appear",
+          "phrase": "The stars appear at night."
         },
         {
           "id": "8-16",
           "english": "buy",
           "portugues": "comprar",
           "audio": "/src/assets/audio/vocabulary-portugues/module-08/buy.mp3",
-          "hint": "Comprar = Buy"
+          "hint": "Comprar = Buy",
+          "phrase": "I want to buy a new book."
         },
         {
           "id": "8-17",
           "english": "wait",
           "portugues": "esperar",
           "audio": "/src/assets/audio/vocabulary-portugues/module-08/wait.mp3",
-          "hint": "Esperar = Wait"
+          "hint": "Esperar = Wait",
+          "phrase": "Please wait for me."
         },
         {
           "id": "8-18",
           "english": "serve",
           "portugues": "servir",
           "audio": "/src/assets/audio/vocabulary-portugues/module-08/serve.mp3",
-          "hint": "Servir = Serve"
+          "hint": "Servir = Serve",
+          "phrase": "They serve lunch at noon."
         },
         {
           "id": "8-19",
           "english": "die",
           "portugues": "morrer",
           "audio": "/src/assets/audio/vocabulary-portugues/module-08/die.mp3",
-          "hint": "Morrer = Die"
+          "hint": "Morrer = Die",
+          "phrase": "Plants die without water."
         },
         {
           "id": "8-20",
           "english": "send",
           "portugues": "enviar",
           "audio": "/src/assets/audio/vocabulary-portugues/module-08/send.mp3",
-          "hint": "Enviar = Send"
+          "hint": "Enviar = Send",
+          "phrase": "I will send you an email."
         }
       ]
     },
@@ -1177,140 +1337,160 @@
           "english": "home",
           "portugues": "casa",
           "audio": "/src/assets/audio/vocabulary-portugues/module-09/home.mp3",
-          "hint": "Casa = Home"
+          "hint": "Casa = Home",
+          "phrase": "I am going home now."
         },
         {
           "id": "9-2",
           "english": "life",
           "portugues": "vida",
           "audio": "/src/assets/audio/vocabulary-portugues/module-09/life.mp3",
-          "hint": "Vida = Life"
+          "hint": "Vida = Life",
+          "phrase": "Life is full of surprises."
         },
         {
           "id": "9-3",
           "english": "world",
           "portugues": "mundo",
           "audio": "/src/assets/audio/vocabulary-portugues/module-09/world.mp3",
-          "hint": "Mundo = World"
+          "hint": "Mundo = World",
+          "phrase": "The world is very big."
         },
         {
           "id": "9-4",
           "english": "school",
           "portugues": "escola",
           "audio": "/src/assets/audio/vocabulary-portugues/module-09/school.mp3",
-          "hint": "Escola = School"
+          "hint": "Escola = School",
+          "phrase": "My school is near my house."
         },
         {
           "id": "9-5",
           "english": "hand",
           "portugues": "mão",
           "audio": "/src/assets/audio/vocabulary-portugues/module-09/hand.mp3",
-          "hint": "Mão = Hand"
+          "hint": "Mão = Hand",
+          "phrase": "Please raise your hand."
         },
         {
           "id": "9-6",
           "english": "part",
           "portugues": "parte",
           "audio": "/src/assets/audio/vocabulary-portugues/module-09/part.mp3",
-          "hint": "Parte = Part"
+          "hint": "Parte = Part",
+          "phrase": "This is my favorite part of the movie."
         },
         {
           "id": "9-7",
           "english": "child",
           "portugues": "criança",
           "audio": "/src/assets/audio/vocabulary-portugues/module-09/child.mp3",
-          "hint": "Criança = Child"
+          "hint": "Criança = Child",
+          "phrase": "The child is playing with a ball."
         },
         {
           "id": "9-8",
           "english": "eye",
           "portugues": "olho",
           "audio": "/src/assets/audio/vocabulary-portugues/module-09/eye.mp3",
-          "hint": "Olho = Eye"
+          "hint": "Olho = Eye",
+          "phrase": "The doctor checked my eye."
         },
         {
           "id": "9-9",
           "english": "woman",
           "portugues": "mulher",
           "audio": "/src/assets/audio/vocabulary-portugues/module-09/woman.mp3",
-          "hint": "Mulher = Woman"
+          "hint": "Mulher = Woman",
+          "phrase": "That woman is my teacher."
         },
         {
           "id": "9-10",
           "english": "man",
           "portugues": "homem",
           "audio": "/src/assets/audio/vocabulary-portugues/module-09/man.mp3",
-          "hint": "Homem = Man"
+          "hint": "Homem = Man",
+          "phrase": "The man is reading a newspaper."
         },
         {
           "id": "9-11",
           "english": "place",
           "portugues": "lugar",
           "audio": "/src/assets/audio/vocabulary-portugues/module-09/place.mp3",
-          "hint": "Lugar = Place"
+          "hint": "Lugar = Place",
+          "phrase": "This is a nice place to rest."
         },
         {
           "id": "9-12",
           "english": "week",
           "portugues": "semana",
           "audio": "/src/assets/audio/vocabulary-portugues/module-09/week.mp3",
-          "hint": "Semana = Week"
+          "hint": "Semana = Week",
+          "phrase": "I go to the gym twice a week."
         },
         {
           "id": "9-13",
           "english": "case",
           "portugues": "caso",
           "audio": "/src/assets/audio/vocabulary-portugues/module-09/case.mp3",
-          "hint": "Caso = Case"
+          "hint": "Caso = Case",
+          "phrase": "In this case, you are right."
         },
         {
           "id": "9-14",
           "english": "point",
           "portugues": "ponto",
           "audio": "/src/assets/audio/vocabulary-portugues/module-09/point.mp3",
-          "hint": "Ponto = Point"
+          "hint": "Ponto = Point",
+          "phrase": "What is the main point of the story?"
         },
         {
           "id": "9-15",
           "english": "company",
           "portugues": "empresa",
           "audio": "/src/assets/audio/vocabulary-portugues/module-09/company.mp3",
-          "hint": "Empresa = Company"
+          "hint": "Empresa = Company",
+          "phrase": "She works for a big company."
         },
         {
           "id": "9-16",
           "english": "number",
           "portugues": "número",
           "audio": "/src/assets/audio/vocabulary-portugues/module-09/number.mp3",
-          "hint": "Número = Number"
+          "hint": "Número = Number",
+          "phrase": "What is your phone number?"
         },
         {
           "id": "9-17",
           "english": "group",
           "portugues": "grupo",
           "audio": "/src/assets/audio/vocabulary-portugues/module-09/group.mp3",
-          "hint": "Grupo = Group"
+          "hint": "Grupo = Group",
+          "phrase": "We work in a small group."
         },
         {
           "id": "9-18",
           "english": "problem",
           "portugues": "problema",
           "audio": "/src/assets/audio/vocabulary-portugues/module-09/problem.mp3",
-          "hint": "Problema = Problem"
+          "hint": "Problema = Problem",
+          "phrase": "We need to solve this problem."
         },
         {
           "id": "9-19",
           "english": "fact",
           "portugues": "fato",
           "audio": "/src/assets/audio/vocabulary-portugues/module-09/fact.mp3",
-          "hint": "Fato = Fact"
+          "hint": "Fato = Fact",
+          "phrase": "In fact, I agree with you."
         },
         {
           "id": "9-20",
           "english": "thing",
           "portugues": "coisa",
           "audio": "/src/assets/audio/vocabulary-portugues/module-09/thing.mp3",
-          "hint": "Coisa = Thing"
+          "hint": "Coisa = Thing",
+          "phrase": "This is an important thing to know."
         }
       ]
     },
@@ -1323,140 +1503,160 @@
           "english": "great",
           "portugues": "ótimo",
           "audio": "/src/assets/audio/vocabulary-portugues/module-10/great.mp3",
-          "hint": "Ótimo / grande = Great"
+          "hint": "Ótimo / grande = Great",
+          "phrase": "That is a great idea!"
         },
         {
           "id": "10-2",
           "english": "big",
           "portugues": "grande",
           "audio": "/src/assets/audio/vocabulary-portugues/module-10/big.mp3",
-          "hint": "Grande = Big"
+          "hint": "Grande = Big",
+          "phrase": "They live in a big house."
         },
         {
           "id": "10-3",
           "english": "small",
           "portugues": "pequeno",
           "audio": "/src/assets/audio/vocabulary-portugues/module-10/small.mp3",
-          "hint": "Pequeno = Small"
+          "hint": "Pequeno = Small",
+          "phrase": "I have a small dog."
         },
         {
           "id": "10-4",
           "english": "large",
           "portugues": "grande",
           "audio": "/src/assets/audio/vocabulary-portugues/module-10/large.mp3",
-          "hint": "Grande / amplo = Large"
+          "hint": "Grande / amplo = Large",
+          "phrase": "The hotel has a large swimming pool."
         },
         {
           "id": "10-5",
           "english": "next",
           "portugues": "próximo",
           "audio": "/src/assets/audio/vocabulary-portugues/module-10/next.mp3",
-          "hint": "Próximo = Next"
+          "hint": "Próximo = Next",
+          "phrase": "See you next week."
         },
         {
           "id": "10-6",
           "english": "early",
           "portugues": "cedo",
           "audio": "/src/assets/audio/vocabulary-portugues/module-10/early.mp3",
-          "hint": "Cedo = Early"
+          "hint": "Cedo = Early",
+          "phrase": "I wake up early every day."
         },
         {
           "id": "10-7",
           "english": "young",
           "portugues": "jovem",
           "audio": "/src/assets/audio/vocabulary-portugues/module-10/young.mp3",
-          "hint": "Jovem = Young"
+          "hint": "Jovem = Young",
+          "phrase": "The young boy plays soccer."
         },
         {
           "id": "10-8",
           "english": "important",
           "portugues": "importante",
           "audio": "/src/assets/audio/vocabulary-portugues/module-10/important.mp3",
-          "hint": "Importante = Important"
+          "hint": "Importante = Important",
+          "phrase": "It is important to practice English."
         },
         {
           "id": "10-9",
           "english": "few",
           "portugues": "poucos",
           "audio": "/src/assets/audio/vocabulary-portugues/module-10/few.mp3",
-          "hint": "Poucos = Few"
+          "hint": "Poucos = Few",
+          "phrase": "I have a few friends here."
         },
         {
           "id": "10-10",
           "english": "public",
           "portugues": "público",
           "audio": "/src/assets/audio/vocabulary-portugues/module-10/public.mp3",
-          "hint": "Público = Public"
+          "hint": "Público = Public",
+          "phrase": "This is a public library."
         },
         {
           "id": "10-11",
           "english": "bad",
           "portugues": "ruim",
           "audio": "/src/assets/audio/vocabulary-portugues/module-10/bad.mp3",
-          "hint": "Ruim = Bad"
+          "hint": "Ruim = Bad",
+          "phrase": "The weather is bad today."
         },
         {
           "id": "10-12",
           "english": "same",
           "portugues": "mesmo",
           "audio": "/src/assets/audio/vocabulary-portugues/module-10/same.mp3",
-          "hint": "Mesmo = Same"
+          "hint": "Mesmo = Same",
+          "phrase": "We have the same problem."
         },
         {
           "id": "10-13",
           "english": "able",
           "portugues": "capaz",
           "audio": "/src/assets/audio/vocabulary-portugues/module-10/able.mp3",
-          "hint": "Capaz = Able"
+          "hint": "Capaz = Able",
+          "phrase": "I am able to help you."
         },
         {
           "id": "10-14",
           "english": "high",
           "portugues": "alto",
           "audio": "/src/assets/audio/vocabulary-portugues/module-10/high.mp3",
-          "hint": "Alto = High"
+          "hint": "Alto = High",
+          "phrase": "The mountain is very high."
         },
         {
           "id": "10-15",
           "english": "long",
           "portugues": "longo",
           "audio": "/src/assets/audio/vocabulary-portugues/module-10/long.mp3",
-          "hint": "Longo = Long"
+          "hint": "Longo = Long",
+          "phrase": "It is a long road."
         },
         {
           "id": "10-16",
           "english": "little",
           "portugues": "pouco",
           "audio": "/src/assets/audio/vocabulary-portugues/module-10/little.mp3",
-          "hint": "Pouco = Little"
+          "hint": "Pouco = Little",
+          "phrase": "I speak a little Spanish."
         },
         {
           "id": "10-17",
           "english": "old",
           "portugues": "velho",
           "audio": "/src/assets/audio/vocabulary-portugues/module-10/old.mp3",
-          "hint": "Velho = Old"
+          "hint": "Velho = Old",
+          "phrase": "This is an old book."
         },
         {
           "id": "10-18",
           "english": "right",
           "portugues": "certo",
           "audio": "/src/assets/audio/vocabulary-portugues/module-10/right.mp3",
-          "hint": "Certo / direita / direito = Right"
+          "hint": "Certo / direita / direito = Right",
+          "phrase": "Your answer is right."
         },
         {
           "id": "10-19",
           "english": "different",
           "portugues": "diferente",
           "audio": "/src/assets/audio/vocabulary-portugues/module-10/different.mp3",
-          "hint": "Diferente = Different"
+          "hint": "Diferente = Different",
+          "phrase": "This book is different from that one."
         },
         {
           "id": "10-20",
           "english": "last",
           "portugues": "último",
           "audio": "/src/assets/audio/vocabulary-portugues/module-10/last.mp3",
-          "hint": "Último / durar = Last"
+          "hint": "Último / durar = Last",
+          "phrase": "This is the last lesson."
         }
       ]
     }
