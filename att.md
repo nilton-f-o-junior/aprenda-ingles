@@ -1,7 +1,8 @@
 # Atualização
 
+[] Atualizar o menu
+
 [x] Toda vez que avançar, automaticamente reproduzir o som
-- Atualizar o menu
 [x] Tem uma página voltada apenas para traduzir do ingles para o portugues
 [x] Adicionar a opção de áudio de inglês 
 [x] Adicionar uma frase auxiliar
