@@ -115,7 +115,10 @@
 
     <div class="hint-icon-container">
       <button class="play-hint" id="playHint" aria-label="Ler dica!">
-        <img src="../assets/images/hint-button-desktop.svg" alt="Botão Dica">
+        <picture>
+          <source media="(max-width: 480px)" srcset="../assets/images/hint-button-mobile.svg">
+          <img src="../assets/images/hint-button-desktop.svg" alt="Botão Dica">
+        </picture>
       </button>
     </div>
 

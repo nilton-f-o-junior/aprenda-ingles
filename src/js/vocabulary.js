@@ -38,6 +38,7 @@ class LanguageLearning {
             advanceButton: document.getElementById('advanceButton'),
             playHint: document.getElementById('playHint'),
             hintText: document.getElementById('hintText'),
+            phraseText: document.getElementById('phraseText'),
             userInput: document.getElementById('translationInput'),
             micButton: document.getElementById('micButton'),
         };
@@ -154,6 +155,7 @@ class LanguageLearning {
     displayLesson(lesson) {
         if (this.elements.englishPhrase) this.elements.englishPhrase.textContent = lesson[this.direction.source];
         if (this.elements.hintText) this.elements.hintText.textContent = 'Dica!?'; // Sempre começa com "Dica!?"
+        if (this.elements.phraseText) this.elements.phraseText.textContent = lesson.phrase || lesson.phase || '';
         
         this.resetUI();
         this.animateElement(this.elements.englishPhrase, 'fadeIn');

@@ -244,7 +244,8 @@ h2 {
   cursor: pointer;
 }
 
-.card-hint {
+.card-hint,
+.card-phrase {
   display: flex;
   align-items: stretch;
   width: 100%;
@@ -256,20 +257,61 @@ h2 {
   background-color: var(--color-light-yellow);
 }
 
-.play-hint {
-   border: none;
+.card-phrase {
+  height: auto;
+  min-height: 64px;
 }
 
-.hint-section {
+.card-phrase + .card-hint {
+  margin-top: 16px;
+}
+
+.play-hint,
+.play-phrase {
+   padding: 0;
+   border: none;
+   background: transparent;
+   line-height: 0;
+   cursor: pointer;
+}
+
+.phrase-icon-container {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.hint-icon-container {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.hint-icon-container img,
+.phrase-icon-container img {
+  display: block;
+}
+
+.hint-section,
+.phrase-section {
   display: flex;
   align-items: center;
   padding-left: 20px;
 }
 
-.hint-text {
+.phrase-section {
+  padding-right: 20px;
+}
+
+.hint-text,
+.phrase-text {
   font-weight: bold;
   font-style: italic;
   color: var(--text-tertiary);
+}
+
+.phrase-text {
+  line-height: 1.4;
 }
 
 footer {
